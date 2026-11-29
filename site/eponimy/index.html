@@ -1,44 +1,1060 @@
-# Кроссворд «Эпонимы» (29.11.2026)
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Эпонимы – кроссворд – Обожаю Языки</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ЭПОНИМЫ. Интерактивный кроссворд: впишите семь слов, образованных от имён реальных людей, – прямо на этой странице. Немецкая служебная порода собак, главный «виновник» табачной зависимости, ванна с бурлящей водой, покровитель искусств, отказ от отношений в знак протеста, жилой чердак и двигатель – все они названы в честь конкретных людей.">
 
-Страница: `site/eponimy/` (https://adorelanguages.com/site/eponimy/). Разделы: «Загадки», «Этимология». Ссылки на ФБ нет (как у `zaimstvovaniya`). Картинку с сеткой и номерами сделал Вадим; номера печатаются на самой картинке, JS-слоя номеров нет (стандарт с 27.10.2026, CONTRIBUTING «Интерактивные кроссворды»).
+<link rel="canonical" href="https://adorelanguages.com/site/eponimy/">
 
-Картинка для сайта – вторая версия от 29.11.2026: подпись внизу «Все искомые слова образованы от имён реальных людей – см. описание ниже», без ссылки на сайт (первая версия со ссылкой adorelanguages.com/site/eponimy – для соцсетей; на самом сайте ссылка на эту же страницу не нужна, решение Вадима). Сетка во второй версии сдвинута вверх на 70 px – координаты строк измерены заново.
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
-## Слова и сетка (строка/столбец с 1, по белым клеткам картинки 756×756)
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Обожаю Языки">
+<meta property="og:title" content="Эпонимы – Обожаю Языки">
+<meta property="og:description" content="Впишите семь слов, образованных от имён реальных людей, – интерактивный кроссворд прямо на странице.">
+<meta property="og:image" content="https://adorelanguages.com/images/posts/eponimy.png">
+<meta property="og:url" content="https://adorelanguages.com/site/eponimy/">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Эпонимы – Обожаю Языки">
+<meta name="twitter:description" content="Впишите семь слов, образованных от имён реальных людей, – интерактивный кроссворд прямо на странице.">
+<meta name="twitter:image" content="https://adorelanguages.com/images/posts/eponimy.png">
 
-| № | Слово | Направление | Строка | Столбец |
-|---|---|---|---|---|
-| 1 | БОЙКОТ | ↓ | 1 | 3 |
-| 2 | ДОБЕРМАН | → | 2 | 2 |
-| 3 | МАНСАРДА | ↓ | 2 | 7 |
-| 4 | НИКОТИН | → | 4 | 1 |
-| 5 | ДИЗЕЛЬ | ↓ | 5 | 11 |
-| 6 | ДЖАКУЗИ | → | 6 | 5 |
-| 7 | МЕЦЕНАТ | → | 9 | 2 |
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Эпонимы",
+  "description": "ЭПОНИМЫ. Интерактивный кроссворд: впишите семь слов, образованных от имён реальных людей, – прямо на этой странице. Немецкая служебная порода собак, главный «виновник» табачной зависимости, ванна с бурлящей водой, покровитель искусств, отказ от отношений в знак протеста, жилой чердак и двигатель – все они названы в честь конкретных людей.",
+  "image": "https://adorelanguages.com/images/posts/eponimy.png",
+  "keywords": "кроссворд, кроссворды, этимология, загадки, языковыезагадки, эпонимы, обожаюязыки, обожаюязыкознание, языкознание, лингвистика, переводчики, иностранныеязыки, полиглот, филология, наукаоязыке",
+  "inLanguage": "ru",
+  "url": "https://adorelanguages.com/site/eponimy/"
+}
+</script>
 
-42 клетки, 7 пересечений, все буквы на пересечениях совпадают. Нумерация соответствует правилу «сверху вниз, слева направо».
+<style>
+  @font-face { font-family: 'Factora'; src: url('../../FACTORA-REGULAR.OTF'); font-weight: normal; }
+  @font-face { font-family: 'Factora'; src: url('../../FACTORA-BOLD.OTF'); font-weight: bold; }
 
-Пиксельные координаты (измерены по белым клеткам картинки для сайта):
-- `COL_LINES = [140.5, 186.5, 233.0, 279.0, 325.0, 371.0, 417.0, 463.5, 509.5, 555.5, 602.0, 648.5]`
-- `ROW_LINES = [145.5, 191.5, 237.5, 284.0, 330.0, 376.0, 422.0, 468.5, 514.5, 561.0, 607.5]`
+  body {
+    font-family: 'Factora', Georgia, 'Times New Roman', serif;
+    background: #faf9f7;
+    color: #1f1e2e;
+    margin: 0;
+    padding: 32px 20px 60px;
+  }
 
-## Вопросы к кроссворду (текст Вадима)
+  .wrap { max-width: 640px; margin: 0 auto; }
 
-По горизонтали:
-2. Немецкая служебная порода, носящая имя своего создателя.
-4. Главный «виновник» табачной зависимости, названный по фамилии французского дипломата.
-6. Ванна с бурлящей водой, названная по фамилии изобретателей.
-7. Покровитель искусств, названный по имени римского государственного деятеля.
+  /* .home-btn is always absolute, and on top of it so are .hitlist-btn
+     and .share-btn now: which of the two acts as the "anchor" (normal-
+     flow-like, defines the top row's height, flush against .wrap's left
+     edge) and which is the "secondary" (filled-in below, or centered
+     between anchor and home on wide screens) depends on the breakpoint
+     and is decided by the small script near the end of the page. On
+     narrow screens "Поделиться" is the anchor (top row, next to "Дом")
+     and "Повысить рейтинг" is secondary (its own row below); on wide
+     screens the roles are the classic ones - "Повысить рейтинг" anchors
+     the row and "Поделиться" sits centered between it and "Дом". */
+  .top-row-wrap {
+    position: relative;
+    margin-bottom: 14px;
+  }
 
-По вертикали:
-1. Отказ от отношений в знак протеста, названный по фамилии английского управляющего в Ирландии.
-3. Жилой чердак, названный по фамилии французского архитектора XVII века.
-5. Двигатель, названный по фамилии немецкого инженера.
+  .home-btn {
+    position: absolute;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: rgb(45,44,91);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+  }
+  .home-btn svg { display: block; }
 
-## Ответы
+  .hitlist-btn {
+    font-family: -apple-system, Segoe UI, sans-serif;
+    font-size: 0.95em;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgb(45,44,91);
+    text-decoration: none;
+    color: rgb(45,44,91);
+    background: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .hitlist-btn:hover {
+    background: rgb(45,44,91);
+    color: #fff;
+  }
+  .hitlist-btn .star {
+    color: #d4af37;
+    font-size: 1.3em;
+    line-height: 1;
+    animation: star-blink 1.6s ease-in-out infinite;
+  }
+  @keyframes star-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.15; }
+  }
+  .hitlist-btn.sending {
+    opacity: 0.7;
+    cursor: default;
+  }
+  .hitlist-btn.voted {
+    cursor: default;
+    background: rgb(45,44,91);
+    color: #fff;
+  }
+  .hitlist-btn.voted .star {
+    animation: none;
+    opacity: 0.9;
+  }
 
-Под спойлером, **без ссылок**: на сайте нет постов об этих словах (проверено поиском по всем страницам 29.11.2026). Если посты появятся – добавить ссылки, как в `zaimstvovaniya`.
+  /* desktop variant Д: all three top-row elements share the same solid
+     navy fill as "Дом" (on mobile "Повысить рейтинг" stays outlined,
+     see the .top-row-wrap comment above for why). */
+  @media (min-width: 600px) {
+    .hitlist-btn {
+      border: none;
+      background: rgb(45,44,91);
+      color: #fff;
+    }
+    .hitlist-btn:hover {
+      background: rgb(35,34,74);
+    }
+  }
 
-## Проверка
+  img.post-img {
+    width: 100%;
+    max-width: 640px;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 24px;
+  }
 
-Локально (Playwright, 29.11.2026, на второй версии картинки): 42 поля ввода, рамки слов совпадают с сеткой картинки, неверное слово – красная рамка, все 7 верных – «Отгадано слов: 7 из 7 – Браво!», ошибок JS нет. Двусмысленных форм той же длины не найдено.
+  ul.bullets {
+    font-family: 'Factora', Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #1f1e2e;
+    margin: 0 0 22px;
+    padding-left: 20px;
+  }
+
+  .toggle {
+    margin: 24px 0 24px;
+    font-size: 0.95em;
+  }
+  .toggle a {
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgb(45,44,91);
+    margin-right: 10px;
+    text-decoration: none;
+    color: rgb(45,44,91);
+    display: inline-block;
+  }
+  .toggle a:hover {
+    background: rgb(45,44,91);
+    color: white;
+  }
+
+  .tags { margin-bottom: 22px; display: none; }
+  .tags span {
+    font-family: -apple-system, Segoe UI, sans-serif;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid #d8d6e8;
+    color: rgb(45,44,91);
+    display: inline-block;
+    margin: 0 6px 6px 0;
+  }
+  .related {
+    font-family: 'Factora', Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    line-height: 1.55;
+    margin: 0 0 22px;
+  }
+  .related-title {
+    font-weight: bold;
+    color: rgb(45,44,91);
+    margin-bottom: 6px;
+  }
+  .related ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .related a {
+    color: rgb(45,44,91);
+  }
+  .related-columns {
+    display: grid;
+    grid-template-columns: minmax(0, max-content) minmax(0, max-content);
+    gap: 0 28px;
+    max-width: 100%;
+  }
+
+  .answer-spoiler {
+    margin: 0 0 22px;
+    border: 1px solid rgb(45,44,91);
+    border-radius: 12px;
+    padding: 14px 18px;
+  }
+  .answer-spoiler summary {
+    cursor: pointer;
+    font-family: 'Factora', Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 15px;
+    color: rgb(45,44,91);
+    list-style: none;
+  }
+  .answer-spoiler summary::-webkit-details-marker {
+    display: none;
+  }
+  .answer-spoiler summary::after {
+    content: ' \25BE';
+  }
+  .answer-spoiler[open] summary::after {
+    content: ' \25B4';
+  }
+  .answer-spoiler ul.bullets {
+    margin: 12px 0 0;
+    padding-left: 0;
+    list-style: none;
+  }
+  .answer-spoiler p.spoiler-note {
+    font-family: 'Factora', Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #1f1e2e;
+    margin: 16px 0 0;
+  }
+
+
+  .share-btn {
+    font-family: -apple-system, Segoe UI, sans-serif;
+    font-size: 0.95em;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: none;
+    background: rgb(45,44,91);
+    text-decoration: none;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+  .share-btn:hover {
+    background: rgb(35,34,74);
+  }
+  .share-btn svg {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .share-panel {
+    display: none;
+    margin: 16px 0 20px;
+  }
+  .share-panel.open {
+    display: block;
+  }
+  .share-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px 8px;
+    max-width: 320px;
+  }
+  .share-grid a {
+    text-decoration: none;
+    color: rgb(45,44,91);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+  }
+  .share-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .share-label {
+    font-family: -apple-system, Segoe UI, sans-serif;
+    font-size: 11px;
+    text-align: center;
+  }
+  .share-copy-btn {
+    margin-top: 14px;
+    width: 100%;
+    max-width: 320px;
+    font-family: -apple-system, Segoe UI, sans-serif;
+    font-size: 12px;
+    padding: 9px;
+    border-radius: 999px;
+    border: 1px solid rgb(45,44,91);
+    background: #fff;
+    color: rgb(45,44,91);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+  }
+
+  .share-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%) translateY(20px);
+    background: rgb(45,44,91);
+    color: #fff;
+    font-family: -apple-system, Segoe UI, sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    padding: 12px 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    z-index: 1000;
+    max-width: calc(100vw - 40px);
+    text-align: center;
+  }
+  .share-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  .crossword-lede {
+    font-family: 'Factora', Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #1f1e2e;
+    margin: 0 0 10px;
+  }
+  .crossword-status {
+    font-family: -apple-system, Segoe UI, sans-serif;
+    font-size: 15px;
+    color: rgb(90,88,130);
+    margin: 0 0 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 0;
+    transition: background .3s ease, border-color .3s ease, padding .3s ease;
+  }
+  .crossword-status strong {
+    color: rgb(45,44,91);
+    font-variant-numeric: tabular-nums;
+  }
+  .crossword-status.solved {
+    background: #e3f8ed;
+    border-color: rgba(31, 157, 100, 0.35);
+    padding: 10px 14px;
+  }
+  .board-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    aspect-ratio: 1 / 1;
+    margin: 0 0 24px;
+    container-type: inline-size;
+  }
+  .card-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 10px;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+  .input-layer, .outline-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .outline-layer { pointer-events: none; }
+  .input-layer input {
+    position: absolute;
+    border: none;
+    background: transparent;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Factora', Georgia, serif;
+    font-weight: 700;
+    font-size: 4.6cqw;
+    /* Factora's own metrics push a browser's default input text-centering
+       toward the top of the box; line-height:1 removes that built-in
+       offset so the letter sits centered in its cell. */
+    line-height: 1;
+    color: rgb(45, 44, 91);
+    padding: 0;
+    border-radius: 2px;
+  }
+  .input-layer input:focus {
+    outline: none;
+    background: rgba(124, 79, 201, 0.14);
+  }
+  .word-outline {
+    fill: transparent;
+    stroke: transparent;
+    stroke-width: 2.4;
+    transition: stroke .18s ease, fill .18s ease;
+  }
+  .word-outline.correct {
+    stroke: #1f9d64;
+    fill: rgba(31, 157, 100, 0.22);
+  }
+  .word-outline.incorrect {
+    stroke: #d84343;
+    fill: rgba(216, 67, 67, 0.16);
+  }
+  .crossword-status.solved,
+  .crossword-status.solved strong {
+    color: #1f9d64;
+  }
+  .status-bravo {
+    font-weight: bold;
+  }
+  .clues {
+    font-family: 'Factora', Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #1f1e2e;
+    margin: 0 0 22px;
+  }
+  .clues h2 {
+    font-size: 15px;
+    font-weight: bold;
+    color: rgb(45,44,91);
+    margin: 0 0 6px;
+  }
+  .clues ul {
+    margin: 0 0 16px;
+    padding-left: 0;
+    list-style: none;
+  }
+  .clues ul:last-child { margin-bottom: 0; }
+</style>
+<!-- nostat: служебные заходы с ?nostat=1 не считаются в GoatCounter (см. CONTRIBUTING.md) -->
+<script>
+(function () {
+  try {
+    var marked = /[?&]nostat(=|&|#|$)/.test(location.search);
+    if (marked) sessionStorage.setItem('nostat', '1');
+    if (marked || sessionStorage.getItem('nostat') === '1') {
+      window.goatcounter = window.goatcounter || {};
+      window.goatcounter.no_onload = true;
+      window.goatcounter.no_events = true;
+      window.__nostat = true;
+    }
+  } catch (e) {}
+})();
+</script>
+</head>
+
+<body>
+<div class="wrap">
+
+  <div class="top-row-wrap" id="topRowWrap">
+    <!-- Markup order is share, home, rating - not the visual order on
+         every breakpoint (see the CSS comment above .top-row-wrap) -
+         because whichever element is in normal flow first always lands
+         on line 1: on mobile that must be "Поделиться" (the anchor
+         there), and on desktop "Дом" and "Поделиться" are both
+         position:absolute (removed from flow) so "Повысить рейтинг"
+         still starts flush-left regardless of coming last here. -->
+    <button class="share-btn" id="share-btn" type="button"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><circle cx="18" cy="5" r="2.6" stroke="#fff" stroke-width="1.8"/><circle cx="6" cy="12" r="2.6" stroke="#fff" stroke-width="1.8"/><circle cx="18" cy="19" r="2.6" stroke="#fff" stroke-width="1.8"/><path d="M8.3 10.7L15.7 6.3M8.3 13.3l7.4 4.4" stroke="#fff" stroke-width="1.8"/></svg>Поделиться</button>
+    <a class="home-btn" id="homeBtn" href="https://adorelanguages.com" aria-label="На главную страницу">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M3 11.5L12 4l9 7.5" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10v9a1 1 0 0 0 1 1H10a.5.5 0 0 0 .5-.5V15a1.5 1.5 0 0 1 3 0v4.5a.5.5 0 0 0 .5.5h3.5a1 1 0 0 0 1-1v-9" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <a class="hitlist-btn" href="#" id="hitlist-btn"><span class="star star-1">&#9733;</span><span class="label">Повысить рейтинг этого поста</span></a>
+  </div>
+
+  <div class="share-panel" id="share-panel">
+    <div class="share-grid">
+      <a href="#" id="share-whatsapp" target="_blank" rel="noopener"><span class="share-icon" style="background:#25D366"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="#fff" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1l-2.2 2.3z"/></svg></span><span class="share-label">WhatsApp</span></a>
+      <a href="#" id="share-messenger" target="_blank" rel="noopener"><span class="share-icon" style="background:#0084FF"><svg viewBox="0 0 24 24" width="20" height="20"><polygon fill="#fff" points="13,3 5,14 11,14 9,21 19,9 12,9"/></svg></span><span class="share-label">Messenger</span></a>
+      <a href="#" id="share-x" target="_blank" rel="noopener"><span class="share-icon" style="background:rgb(45,44,91)"><svg viewBox="0 0 24 24" width="18" height="18"><line x1="5" y1="5" x2="19" y2="19" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><line x1="19" y1="5" x2="5" y2="19" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span class="share-label">X</span></a>
+      <a href="#" id="share-facebook" target="_blank" rel="noopener"><span class="share-icon" style="background:#1877F2"><svg viewBox="0 0 24 24" width="20" height="20"><text x="12" y="17" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" font-family="Georgia, serif">f</text></svg></span><span class="share-label">Facebook</span></a>
+      <a href="#" id="share-instagram"><span class="share-icon" style="background:#E1306C"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="3.8" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="16.3" cy="7.7" r="1" fill="#fff"/></svg></span><span class="share-label">Instagram</span></a>
+      <a href="#" id="share-telegram" target="_blank" rel="noopener"><span class="share-icon" style="background:#26A5E4"><svg viewBox="0 0 24 24" width="20" height="20"><polygon fill="#fff" points="2,12 22,4 15,20 11,13"/></svg></span><span class="share-label">Telegram</span></a>
+      <a href="#" id="share-viber"><span class="share-icon" style="background:#7360F2"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="#fff" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1l-2.2 2.3z"/></svg></span><span class="share-label">Viber</span></a>
+      <a href="#" id="share-email"><span class="share-icon" style="background:#888780"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="#fff" stroke-width="1.6"/><polyline points="3,6 12,14 21,6" fill="none" stroke="#fff" stroke-width="1.6"/></svg></span><span class="share-label">Email</span></a>
+    </div>
+    <button class="share-copy-btn" id="share-copy-btn" type="button"><span id="share-copy-label">Скопировать ссылку</span></button>
+  </div>
+
+  <div class="share-toast" id="share-toast"></div>
+
+  <p class="crossword-lede">Впиши слово в каждую строку или столбец кроссворда. Рамка вокруг слова станет зелёной, если оно верное, и красной – если нет.</p>
+  <p class="crossword-status" id="statusLine">Отгадано слов: <strong id="solvedCount">0</strong> из <strong id="totalCount">7</strong><span class="status-bravo" id="statusBravo"></span></p>
+
+  <div class="board-wrap">
+    <img class="card-img" id="cardImg" src="/images/posts/eponimy.png" alt="Эпонимы. Кроссворд: сетка из семи пересекающихся слов, образованных от имён реальных людей, пронумерованных от 1 до 7.">
+    <svg class="outline-layer" id="outlineLayer" viewBox="0 0 756 756" preserveAspectRatio="none"></svg>
+    <div class="input-layer" id="inputLayer"></div>
+  </div>
+
+  <div class="clues">
+    <h2>По горизонтали</h2>
+    <ul>
+      <li>2. Немецкая служебная порода, носящая имя своего создателя.</li>
+      <li>4. Главный «виновник» табачной зависимости, названный по фамилии французского дипломата.</li>
+      <li>6. Ванна с бурлящей водой, названная по фамилии изобретателей.</li>
+      <li>7. Покровитель искусств, названный по имени римского государственного деятеля.</li>
+    </ul>
+    <h2>По вертикали</h2>
+    <ul>
+      <li>1. Отказ от отношений в знак протеста, названный по фамилии английского управляющего в Ирландии.</li>
+      <li>3. Жилой чердак, названный по фамилии французского архитектора XVII века.</li>
+      <li>5. Двигатель, названный по фамилии немецкого инженера.</li>
+    </ul>
+  </div>
+
+  <details class="answer-spoiler">
+    <summary>Показать ответы</summary>
+    <ul class="bullets">
+      <li>1. Бойкот</li>
+      <li>2. Доберман</li>
+      <li>3. Мансарда</li>
+      <li>4. Никотин</li>
+      <li>5. Дизель</li>
+      <li>6. Джакузи</li>
+      <li>7. Меценат</li>
+    </ul>
+  </details>
+
+  <!--SECTIONS-->
+
+    <div class="related">
+    <p class="related-title">Разделы:</p>
+    <ul>
+      <li><a href="/links/site/section/zagadki/">Загадки</a></li>
+      <li><a href="/links/site/section/etimologiya/">Этимология</a></li>
+    </ul>
+  </div>
+
+  <div class="toggle">
+    <a href="/links/site/">Поиск</a>
+    <a href="/links/site/all/">Все посты</a>
+  </div>
+
+  <div class="tags">
+    <span>#кроссворд</span><span>#кроссворды</span><span>#этимология</span><span>#загадки</span><span>#языковыезагадки</span><span>#эпонимы</span>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  // Pixel-measured grid-line centers from the actual card image (756x756),
+  // in the image's own coordinate space. One entry per gap between cells
+  // plus the two outer edges (12 for 11 columns, 11 for 10 rows). An SVG
+  // stroke is centered on its path by default, so using these as rect
+  // edges makes the colored outline trace the real printed line exactly.
+  var COL_LINES = [140.5, 186.5, 233.0, 279.0, 325.0, 371.0, 417.0, 463.5, 509.5, 555.5, 602.0, 648.5];
+  var ROW_LINES = [145.5, 191.5, 237.5, 284.0, 330.0, 376.0, 422.0, 468.5, 514.5, 561.0, 607.5];
+
+  var WORDS = [
+    { id: 1, dir: 'down',   row: 1, col: 3,  answer: 'БОЙКОТ' },
+    { id: 2, dir: 'across', row: 2, col: 2,  answer: 'ДОБЕРМАН' },
+    { id: 3, dir: 'down',   row: 2, col: 7,  answer: 'МАНСАРДА' },
+    { id: 4, dir: 'across', row: 4, col: 1,  answer: 'НИКОТИН' },
+    { id: 5, dir: 'down',   row: 5, col: 11, answer: 'ДИЗЕЛЬ' },
+    { id: 6, dir: 'across', row: 6, col: 5,  answer: 'ДЖАКУЗИ' },
+    { id: 7, dir: 'across', row: 9, col: 2,  answer: 'МЕЦЕНАТ' }
+  ];
+
+  function cellsOf(w){
+    var out = [];
+    for (var i = 0; i < w.answer.length; i++){
+      out.push(w.dir === 'across' ? { row: w.row, col: w.col + i } : { row: w.row + i, col: w.col });
+    }
+    return out;
+  }
+  WORDS.forEach(function(w){ w.cells = cellsOf(w); });
+
+  var cellIndex = {}; // "row,col" -> [{word, index}]
+  WORDS.forEach(function(w){
+    w.cells.forEach(function(c, i){
+      var key = c.row + ',' + c.col;
+      (cellIndex[key] = cellIndex[key] || []).push({ word: w, index: i });
+    });
+  });
+
+  function rectPx(rowStart, rowEnd, colStart, colEnd){
+    var x = COL_LINES[colStart - 1];
+    var y = ROW_LINES[rowStart - 1];
+    return { x: x, y: y, width: COL_LINES[colEnd] - x, height: ROW_LINES[rowEnd] - y };
+  }
+
+  var inputLayer = document.getElementById('inputLayer');
+  var outlineLayer = document.getElementById('outlineLayer');
+  var inputs = {};
+
+  Object.keys(cellIndex).forEach(function(key){
+    var parts = key.split(',');
+    var r = parseInt(parts[0], 10), c = parseInt(parts[1], 10);
+    var rect = rectPx(r, r, c, c);
+    var input = document.createElement('input');
+    input.maxLength = 1;
+    input.autocomplete = 'off';
+    input.spellcheck = false;
+    input.dataset.row = r;
+    input.dataset.col = c;
+    input.style.left = (rect.x / 756 * 100) + '%';
+    input.style.top = (rect.y / 756 * 100) + '%';
+    input.style.width = (rect.width / 756 * 100) + '%';
+    input.style.height = (rect.height / 756 * 100) + '%';
+    inputLayer.appendChild(input);
+    inputs[key] = input;
+  });
+
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var outlineEls = {};
+  WORDS.forEach(function(w){
+    var last = w.cells[w.cells.length - 1];
+    var rect = w.dir === 'across'
+      ? rectPx(w.row, w.row, w.col, last.col)
+      : rectPx(w.row, last.row, w.col, w.col);
+    var el = document.createElementNS(SVG_NS, 'rect');
+    el.setAttribute('class', 'word-outline');
+    el.setAttribute('x', rect.x);
+    el.setAttribute('y', rect.y);
+    el.setAttribute('width', rect.width);
+    el.setAttribute('height', rect.height);
+    outlineLayer.appendChild(el);
+    outlineEls[w.id] = el;
+  });
+
+  function normalize(s){
+    return s.toUpperCase().replace(/Ё/g, 'Е');
+  }
+
+  function nextCellKey(word, index){
+    var next = word.cells[index + 1];
+    return next ? (next.row + ',' + next.col) : null;
+  }
+  function prevCellKey(word, index){
+    var prev = word.cells[index - 1];
+    return prev ? (prev.row + ',' + prev.col) : null;
+  }
+
+  var statusLine = document.getElementById('statusLine');
+  var statusBravoEl = document.getElementById('statusBravo');
+  var solvedCountEl = document.getElementById('solvedCount');
+
+  function checkWord(w){
+    var letters = w.cells.map(function(c){ return inputs[c.row + ',' + c.col].value; });
+    var full = letters.every(function(v){ return v.length === 1; });
+    var el = outlineEls[w.id];
+    el.classList.remove('correct', 'incorrect');
+    if (!full) return;
+    var guess = normalize(letters.join(''));
+    var candidates = w.answers || [w.answer];
+    var isCorrect = candidates.some(function(a){ return normalize(a) === guess; });
+    el.classList.add(isCorrect ? 'correct' : 'incorrect');
+  }
+
+  function refreshAll(){
+    WORDS.forEach(checkWord);
+    var solved = WORDS.filter(function(w){ return outlineEls[w.id].classList.contains('correct'); }).length;
+    solvedCountEl.textContent = solved;
+    var allSolved = solved === WORDS.length;
+    statusLine.classList.toggle('solved', allSolved);
+    statusBravoEl.textContent = allSolved ? ' – Браво!' : '';
+  }
+
+  var typingWord = null;
+  var programmaticFocus = false;
+
+  function pickHit(hits, r, c){
+    if (typingWord){
+      var match = hits.find(function(h){ return h.word.id === typingWord.id; });
+      if (match) return match;
+    }
+    var startHere = hits.filter(function(h){ return h.word.row === r && h.word.col === c; });
+    if (startHere.length === 1) return startHere[0];
+    return hits.find(function(h){ return h.word.dir === 'across'; }) || hits[0];
+  }
+
+  function focusCell(key){
+    var el = inputs[key];
+    if (!el) return;
+    programmaticFocus = true;
+    el.focus();
+  }
+
+  Object.keys(inputs).forEach(function(key){
+    var input = inputs[key];
+    input.addEventListener('focus', function(){
+      input.select();
+      if (programmaticFocus){
+        programmaticFocus = false;
+        return;
+      }
+      typingWord = null;
+    });
+    input.addEventListener('input', function(){
+      input.value = input.value.slice(-1);
+      var hits = cellIndex[key];
+      if (input.value){
+        var primary = pickHit(hits, parseInt(input.dataset.row, 10), parseInt(input.dataset.col, 10));
+        typingWord = primary.word;
+        var nk = nextCellKey(primary.word, primary.index);
+        if (nk && inputs[nk]){
+          focusCell(nk);
+        } else {
+          typingWord = null;
+        }
+      }
+      refreshAll();
+    });
+    input.addEventListener('keydown', function(e){
+      var r = parseInt(input.dataset.row, 10), c = parseInt(input.dataset.col, 10);
+      if (e.key === 'Backspace' && !input.value){
+        var hits = cellIndex[key];
+        var primary = pickHit(hits, r, c);
+        var pk = prevCellKey(primary.word, primary.index);
+        if (pk && inputs[pk]) focusCell(pk);
+      } else if (e.key === 'Tab'){
+        var hits2 = cellIndex[key];
+        var primary2 = pickHit(hits2, r, c);
+        typingWord = primary2.word;
+        var tk = e.shiftKey ? prevCellKey(primary2.word, primary2.index) : nextCellKey(primary2.word, primary2.index);
+        if (tk && inputs[tk]){
+          e.preventDefault();
+          focusCell(tk);
+        }
+      }
+    });
+  });
+
+  refreshAll();
+})();
+</script>
+<script>
+(function() {
+  // .home-btn is always positioned by this script (never by CSS flex).
+  // Of the other two elements, whichever is the "anchor" for the
+  // current breakpoint is put in normal flow and alone defines the top
+  // row's natural height, matching the 8px gap used before a stacked
+  // button on every other post page; the "secondary" element either
+  // sits centered exactly midway between the anchor and the home button
+  // (wide screens, when there's room) or stacks in its own row below
+  // (narrow screens, and wide screens too if there isn't room). At
+  // every width home sits flush against the content column's own right
+  // edge (.wrap) - the same zero-gap treatment the anchor gets against
+  // the left edge, mirrored - rather than centered in whatever space
+  // happens to be left.
+  //
+  // On wide screens the anchor is "Повысить рейтинг" (the classic
+  // layout); on narrow screens the anchor is "Поделиться" instead, so
+  // it sits in the top row next to "Дом" (both filled navy) while
+  // "Повысить рейтинг" (unfilled on mobile) drops to its own row below.
+  var wrap = document.getElementById('topRowWrap');
+  var pill = document.getElementById('hitlist-btn');
+  var home = document.getElementById('homeBtn');
+  var share = document.getElementById('share-btn');
+  var wrapEl = document.querySelector('.wrap');
+  var mq = window.matchMedia('(min-width: 600px)');
+  var HOME_SIZE = 52;
+  // Minimum breathing room to leave on each side of the secondary
+  // element when centering it between the anchor and the home button.
+  // If the gap is too narrow for that (can happen right around the
+  // breakpoint, where the three buttons are close to not fitting on one
+  // line at all), layout() falls back to the stacked arrangement
+  // instead of letting the buttons overlap.
+  var MIN_SHARE_GAP = 10;
+
+  function setAnchor(el) {
+    el.style.position = 'static';
+    el.style.left = '';
+    el.style.top = '';
+    el.style.display = 'inline-flex';
+    el.style.width = 'auto';
+    el.style.marginTop = '0';
+  }
+
+  // The secondary element is always position:absolute - whether it's
+  // centered between anchor and home, or dropped to its own row below -
+  // so its vertical placement can always be computed explicitly against
+  // home's actual bottom edge. That matters now that "Дом" is taller
+  // than either button's own row: a plain CSS margin-top under the
+  // anchor's flow position would clear the anchor's bottom but not
+  // home's lower overhang, exactly the overlap this replaces.
+  function freeSecondary(el) {
+    el.style.position = 'absolute';
+    el.style.marginTop = '0';
+    el.style.display = 'inline-flex';
+    el.style.width = 'auto';
+  }
+
+  function layout() {
+    var desktop = mq.matches;
+    var anchor = desktop ? pill : share;
+    var secondary = desktop ? share : pill;
+
+    setAnchor(anchor);
+    freeSecondary(secondary);
+
+    var wrapRect = wrap.getBoundingClientRect();
+    var anchorRect = anchor.getBoundingClientRect();
+    var anchorLeftRel = anchorRect.left - wrapRect.left;
+    var anchorCenterY = anchorRect.top - wrapRect.top + anchorRect.height / 2;
+
+    var edgeRel = wrapEl.getBoundingClientRect().right - wrapRect.left;
+    var homeLeftRel = edgeRel - HOME_SIZE;
+    var homeTopRel = anchorCenterY - HOME_SIZE / 2;
+
+    home.style.left = homeLeftRel + 'px';
+    home.style.top = homeTopRel + 'px';
+
+    var anchorBottomRel = anchorRect.top - wrapRect.top + anchorRect.height;
+    var homeBottomRel = homeTopRel + HOME_SIZE;
+    var neededHeight = Math.max(anchorRect.height, homeBottomRel);
+    var inline = false;
+
+    if (desktop) {
+      var homeLeftAbs = wrapRect.left + homeLeftRel;
+      var gap = homeLeftAbs - anchorRect.right;
+      if (gap >= secondary.offsetWidth + MIN_SHARE_GAP * 2) {
+        inline = true;
+        var midX = (anchorRect.right + homeLeftAbs) / 2;
+        secondary.style.left = (midX - wrapRect.left - secondary.offsetWidth / 2) + 'px';
+        secondary.style.top = (anchorCenterY - secondary.offsetHeight / 2) + 'px';
+        neededHeight = Math.max(neededHeight, anchorCenterY + secondary.offsetHeight / 2);
+      }
+    }
+
+    if (!inline) {
+      var stackTopRel = Math.max(anchorBottomRel, homeBottomRel) + 8;
+      secondary.style.left = anchorLeftRel + 'px';
+      secondary.style.top = stackTopRel + 'px';
+      neededHeight = Math.max(neededHeight, stackTopRel + secondary.offsetHeight);
+    }
+
+    wrap.style.minHeight = neededHeight + 'px';
+  }
+
+  layout();
+  window.addEventListener('resize', layout);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(layout);
+  }
+})();
+</script>
+<script>
+(function() {
+  var API_URL = 'https://script.google.com/macros/s/AKfycbwo0yIv4Fa69mDJJKjdn3w-cUJsvP-XCCJnSAeydgvMBuFhVRxS2qo8fmUk3n3hqBNHjA/exec';
+  var POST_TITLE = "Эпонимы";
+  var VOTED_KEY = 'adore_hitlist_voted_posts';
+  var btn = document.getElementById('hitlist-btn');
+  var label = btn.querySelector('.label');
+
+  function getVoted() {
+    try { return JSON.parse(localStorage.getItem(VOTED_KEY) || '[]'); } catch (e) { return []; }
+  }
+  function markVoted(title) {
+    var voted = getVoted();
+    if (voted.indexOf(title) === -1) {
+      voted.push(title);
+      localStorage.setItem(VOTED_KEY, JSON.stringify(voted));
+    }
+  }
+
+  if (getVoted().indexOf(POST_TITLE) !== -1) {
+    btn.classList.add('voted');
+    label.textContent = 'Уже в любимых постах!';
+  }
+
+  btn.addEventListener('click', function(e) {
+    e.preventDefault();
+    if (btn.classList.contains('voted')) return;
+    // Мобильные браузеры часто блокируют переход, если он происходит уже
+    // после того, как асинхронный fetch успел завершиться (жест пользователя
+    // к этому моменту как бы "устарел"). Поэтому переходим сразу же, синхронно
+    // по клику, а сам запрос отправляем с keepalive: true – он гарантированно
+    // долетит до сервера, даже если страница в этот момент уже начала уходить.
+    btn.classList.add('voted');
+    markVoted(POST_TITLE);
+    try {
+      fetch(API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        keepalive: true,
+        body: JSON.stringify({ action: 'vote_post', poll: 'hitlist', text: POST_TITLE })
+      }).catch(function() {});
+    } catch (err) {}
+    window.location.href = 'https://adorelanguages.com/golosovania/hitlist/';
+  });
+})();
+</script>
+
+<script>
+(function() {
+  function trackShare(name, title) {
+    if (!window.__nostat && window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({
+        path: function(p) { return name + '-' + p; },
+        title: title,
+        event: true
+      });
+    }
+  }
+
+  var shareBtn = document.getElementById('share-btn');
+  var sharePanel = document.getElementById('share-panel');
+  if (shareBtn && sharePanel) {
+    shareBtn.addEventListener('click', function() {
+      sharePanel.classList.toggle('open');
+      trackShare('share-panel-open', 'Поделиться: открыта панель');
+    });
+  }
+
+  var canonicalEl = document.querySelector('link[rel="canonical"]');
+  var pageUrl = canonicalEl ? canonicalEl.href : window.location.href;
+  var pageTitle = document.title.split(' – ')[0];
+  try {
+    var ld = document.querySelector('script[type="application/ld+json"]');
+    if (ld) {
+      var data = JSON.parse(ld.textContent);
+      if (data && data.headline) pageTitle = data.headline;
+    }
+  } catch (e) {}
+  var shareText = pageTitle + ' – Обожаю Языки';
+
+  var links = {
+    'share-whatsapp': 'https://wa.me/?text=' + encodeURIComponent(shareText + ' ' + pageUrl),
+    'share-messenger': 'fb-messenger://share?link=' + encodeURIComponent(pageUrl),
+    'share-x': 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(shareText),
+    'share-facebook': 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(pageUrl),
+    'share-telegram': 'https://t.me/share/url?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(shareText),
+    'share-viber': 'viber://forward?text=' + encodeURIComponent(shareText + ' ' + pageUrl),
+    'share-email': 'mailto:?subject=' + encodeURIComponent(shareText) + '&body=' + encodeURIComponent(pageUrl)
+  };
+  Object.keys(links).forEach(function(id) {
+    var el = document.getElementById(id);
+    if (el) el.href = links[id];
+  });
+
+  var plainShareTitles = {
+    'share-whatsapp': 'Поделиться: WhatsApp',
+    'share-messenger': 'Поделиться: Messenger',
+    'share-x': 'Поделиться: X',
+    'share-telegram': 'Поделиться: Telegram',
+    'share-viber': 'Поделиться: Viber',
+    'share-email': 'Поделиться: Email'
+  };
+  Object.keys(plainShareTitles).forEach(function(id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('click', function() { trackShare(id, plainShareTitles[id]); });
+  });
+
+  function copyLink() {
+    var done = function() {
+      var label = document.getElementById('share-copy-label');
+      if (label) {
+        var old = label.textContent;
+        label.textContent = 'Скопировано!';
+        setTimeout(function() { label.textContent = old; }, 1500);
+      }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(pageUrl).then(done).catch(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = pageUrl;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      done();
+    }
+  }
+
+  var copyBtn = document.getElementById('share-copy-btn');
+  if (copyBtn) copyBtn.addEventListener('click', function() {
+    trackShare('share-copy-link', 'Поделиться: скопировать ссылку');
+    copyLink();
+  });
+
+  var toastEl = document.getElementById('share-toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function() { toastEl.classList.remove('show'); }, 3500);
+  }
+
+  var isMobile = /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent);
+
+  var igBtn = document.getElementById('share-instagram');
+  if (igBtn) {
+    igBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      trackShare('share-instagram', 'Поделиться: Instagram');
+      copyLink();
+      showToast('Ссылка скопирована! Вставьте её в Instagram.');
+    });
+  }
+
+  // На мобильных устройствах приложение Facebook часто перехватывает ссылку
+  // sharer.php через Universal Links / App Links и открывает само приложение,
+  // но не подхватывает параметр u= для создания поста - это известное
+  // ограничение на стороне самого Facebook (воспроизводится стабильно), а не
+  // баг сайта. Поэтому на мобильном переход на facebook.com вообще не
+  // выполняется - вместо этого ссылка копируется в буфер и показывается явное
+  // уведомление с инструкцией (просто "тихого" копирования недостаточно,
+  // потому что человек не успевает его заметить перед переходом в другое
+  // приложение). На компьютере sharer.php открывает нормальный попап
+  // "Поделиться" и работает штатно - там поведение не меняем.
+  var fbBtn = document.getElementById('share-facebook');
+  if (fbBtn) {
+    if (isMobile) {
+      fbBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        trackShare('share-facebook', 'Поделиться: Facebook');
+        copyLink();
+        showToast('Ссылка скопирована! Откройте Facebook и вставьте её в новый пост.');
+      });
+    } else {
+      fbBtn.addEventListener('click', function() {
+        trackShare('share-facebook', 'Поделиться: Facebook');
+        copyLink();
+      });
+    }
+  }
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5e23ae9ee4d4676a54181e8052d5ca0"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- GoatCounter Web Analytics --><script data-goatcounter="https://adorelanguages.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- End GoatCounter Web Analytics -->
+</body>
+</html>
