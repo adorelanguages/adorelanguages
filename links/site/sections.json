@@ -251,7 +251,8 @@
         "perebor",
         "kriket",
         "kakubityi",
-        "analnyi"
+        "analnyi",
+        "muhiislony"
       ],
       "арабский": [
         "pustynyasahara",
@@ -266,7 +267,8 @@
         "shakira",
         "arabskieslozhnosti",
         "perebor",
-        "spokoinoinochi"
+        "spokoinoinochi",
+        "muhiislony"
       ],
       "белорусский": [
         "letobabok",
@@ -277,7 +279,8 @@
         "armyanktuaciya",
         "sobakahozyainaneuznaet",
         "lingvoprosiki2",
-        "zaberubol"
+        "zaberubol",
+        "muhiislony"
       ],
       "африкаанс": [
         "krossulya",
@@ -306,7 +309,8 @@
         "vdvuhshagah",
         "stereotipy",
         "udareniya",
-        "potselodrug"
+        "potselodrug",
+        "muhiislony"
       ],
       "голландский": [
         "dikiiobraz",
@@ -512,7 +516,8 @@
         "dvuhnezaitsev",
         "divannayakartoshka",
         "zhenchinamushchina",
-        "poslevirkoly"
+        "poslevirkoly",
+        "vdohi"
       ],
       "осетинский": [
         "sedmayavodanakisele",
@@ -541,7 +546,8 @@
         "udareniya",
         "letobabok",
         "slavyanskiyavgust",
-        "privetpoka"
+        "privetpoka",
+        "muhiislony"
       ],
       "португальский": [
         "kafune",
@@ -724,7 +730,9 @@
         "dikiiobraz",
         "moyushchiymedved",
         "medvedberyoza",
-        "lingvoprosiki5"
+        "lingvoprosiki5",
+        "muhiislony",
+        "vdohi"
       ],
       "эсперанто": [
         "zanimatelnoesovpadenie",
@@ -927,7 +935,8 @@
       "petigovorit",
       "afrikanskoe",
       "hotetlyubit",
-      "schitaemyazyki"
+      "schitaemyazyki",
+      "vdohi"
     ]
   },
   "igraslov": {
@@ -1016,7 +1025,8 @@
         "rytdokitaya",
         "perebor",
         "kriket",
-        "kakubityi"
+        "kakubityi",
+        "muhiislony"
       ],
       "белорусский": [
         "letobabok"
@@ -1092,7 +1102,8 @@
         "dvuhnezaitsev",
         "datnedat",
         "vdvuhshagah",
-        "letobabok"
+        "letobabok",
+        "muhiislony"
       ],
       "украинский": [
         "letobabok"
@@ -1130,7 +1141,8 @@
       ],
       "армянский": [
         "sobakahozyainaneuznaet",
-        "zaberubol"
+        "zaberubol",
+        "muhiislony"
       ],
       "русский": [
         "dvabelmesa",
@@ -1173,18 +1185,23 @@
       ],
       "венгерский": [
         "vdvuhshagah",
-        "potselodrug"
+        "potselodrug",
+        "muhiislony"
       ],
       "арабский": [
         "kaksobaka",
         "perebor",
-        "spokoinoinochi"
+        "spokoinoinochi",
+        "muhiislony"
       ],
       "каракалпакский": [
         "sobralsyaiushyol"
       ],
       "японский": [
         "toporimolotok"
+      ],
+      "шведский": [
+        "muhiislony"
       ]
     }
   },
@@ -1303,7 +1320,8 @@
       "sobanikuly",
       "koza",
       "perebor",
-      "korollev"
+      "korollev",
+      "muhiislony"
     ]
   },
   "sport": {
