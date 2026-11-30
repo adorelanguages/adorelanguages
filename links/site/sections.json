@@ -399,7 +399,8 @@
         "prazdnavgust",
         "tysyachashagov",
         "gorki",
-        "zolotyeyabloki"
+        "zolotyeyabloki",
+        "privetpoka"
       ],
       "каталанский": [
         "pitsy",
@@ -492,7 +493,8 @@
         "yazykdlyavseh",
         "vtulussovoi",
         "klyuvszadi",
-        "kakubityi"
+        "kakubityi",
+        "privetpoka"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -538,7 +540,8 @@
         "vdvuhshagah",
         "udareniya",
         "letobabok",
-        "slavyanskiyavgust"
+        "slavyanskiyavgust",
+        "privetpoka"
       ],
       "португальский": [
         "kafune",
@@ -682,14 +685,16 @@
         "yazykvkarmane",
         "tysyachashagov",
         "gorki",
-        "baget"
+        "baget",
+        "privetpoka"
       ],
       "хорватский": [
         "listopad",
         "teloslavyanina",
         "vremyaipogoda",
         "bolhorvatov",
-        "slavyanskiyavgust"
+        "slavyanskiyavgust",
+        "unesyonnyevetrom"
       ],
       "черкесский": [
         "kak-dela",
@@ -783,7 +788,8 @@
         "tsundoku",
         "allo",
         "kamikadze",
-        "neochevidno"
+        "neochevidno",
+        "toporimolotok"
       ],
       "латынь": [
         "yugovostok",
@@ -889,7 +895,8 @@
       "katavasiya",
       "horosho",
       "kakubityi",
-      "gribovnichat"
+      "gribovnichat",
+      "toporimolotok"
     ]
   },
   "lingvistika": {
@@ -1175,6 +1182,9 @@
       ],
       "каракалпакский": [
         "sobralsyaiushyol"
+      ],
+      "японский": [
+        "toporimolotok"
       ]
     }
   },
@@ -1209,7 +1219,8 @@
       "ditloid",
       "alipapa",
       "netlenka",
-      "ochepyatki"
+      "ochepyatki",
+      "unesyonnyevetrom"
     ]
   },
   "edanapitki": {
