@@ -166,7 +166,9 @@
       "tysyachashagov",
       "eponimy",
       "zolotyeyabloki",
-      "tsyts"
+      "tsyts",
+      "tost",
+      "vaflirovat"
     ]
   },
   "yazyki": {
@@ -255,7 +257,8 @@
         "kakubityi",
         "analnyi",
         "muhiislony",
-        "audism"
+        "audism",
+        "tost"
       ],
       "арабский": [
         "pustynyasahara",
@@ -407,7 +410,8 @@
         "tysyachashagov",
         "gorki",
         "zolotyeyabloki",
-        "privetpoka"
+        "privetpoka",
+        "mutanty"
       ],
       "каталанский": [
         "pitsy",
@@ -496,13 +500,13 @@
         "svinyutebe",
         "letushki",
         "spuskatshtany",
-        "vodaizkyolna",
         "dvizhuha",
         "yazykdlyavseh",
         "vtulussovoi",
         "klyuvszadi",
         "kakubityi",
-        "privetpoka"
+        "privetpoka",
+        "mugroza"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -575,7 +579,8 @@
         "nesoglasie",
         "shahimat",
         "ubityienot",
-        "tsyts"
+        "tsyts",
+        "okayannyepravila"
       ],
       "сербский": [
         "srpskopismo",
@@ -688,7 +693,6 @@
         "chihatnalyubov",
         "vilozhki",
         "morozhenoe",
-        "vodaizkyolna",
         "frantsuzyine",
         "alimenty",
         "klyuvszadi",
@@ -697,7 +701,8 @@
         "tysyachashagov",
         "gorki",
         "baget",
-        "privetpoka"
+        "privetpoka",
+        "vaflirovat"
       ],
       "хорватский": [
         "listopad",
@@ -737,7 +742,8 @@
         "medvedberyoza",
         "lingvoprosiki5",
         "muhiislony",
-        "vdohi"
+        "vdohi",
+        "mugroza"
       ],
       "эсперанто": [
         "zanimatelnoesovpadenie",
@@ -911,7 +917,9 @@
       "kakubityi",
       "gribovnichat",
       "toporimolotok",
-      "tsyts"
+      "tsyts",
+      "okayannyepravila",
+      "mugroza"
     ]
   },
   "lingvistika": {
@@ -1090,7 +1098,8 @@
         "svinyutebe",
         "spuskatshtany",
         "vtulussovoi",
-        "kakubityi"
+        "kakubityi",
+        "mugroza"
       ],
       "норвежский": [
         "dvuhnezaitsev",
@@ -1208,7 +1217,8 @@
         "toporimolotok"
       ],
       "шведский": [
-        "muhiislony"
+        "muhiislony",
+        "mugroza"
       ]
     }
   },
@@ -1279,7 +1289,9 @@
       "alimenty",
       "pivozimoi",
       "baget",
-      "zolotyeyabloki"
+      "zolotyeyabloki",
+      "tost",
+      "vaflirovat"
     ]
   },
   "rasteniya": {
@@ -1328,7 +1340,8 @@
       "koza",
       "perebor",
       "korollev",
-      "muhiislony"
+      "muhiislony",
+      "mugroza"
     ]
   },
   "sport": {
