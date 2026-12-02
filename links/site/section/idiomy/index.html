@@ -73,16 +73,6 @@
     font-weight: bold;
   }
 
-  .lang-pages {
-    margin: 0 0 16px;
-    font-size: 0.9em;
-    line-height: 1.5;
-    opacity: 0.85;
-  }
-  .lang-pages a {
-    color: rgb(45, 44, 91);
-  }
-
   .lang-search {
     width: 100%;
     height: 40px;
@@ -262,8 +252,6 @@
   </div>
 
   <p class="lang-page-current" id="lang-page-current" style="display:none;"></p>
-
-  <p class="lang-pages">Подробные обзоры по языкам: <a href="/links/site/section/idiomy/angliyskiy/">английские идиомы</a></p>
 
   <div class="reel-wrap">
     <div class="reel-arrow up"></div>
@@ -650,7 +638,7 @@
 <script>
 (function () {
   var LANG_PAGES = {
-    'английский': { url: '/links/site/section/idiomy/angliyskiy/', label: 'английские идиомы' }
+    'английский': { url: '/links/site/section/idiomy/angliyskiy/', label: 'английских идиом' }
   };
   var titleEl = document.getElementById('title');
   var linkEl = document.getElementById('lang-page-current');
@@ -660,7 +648,7 @@
     var lang = m ? m[1] : null;
     var page = lang && LANG_PAGES[lang];
     if (page) {
-      linkEl.innerHTML = '→ <a href="' + page.url + '">Подробная страница: ' + page.label + '</a>';
+      linkEl.innerHTML = '→ <a href="' + page.url + '">Страница ' + page.label + '</a>';
       linkEl.style.display = '';
     } else {
       linkEl.style.display = 'none';
