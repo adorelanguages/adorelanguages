@@ -75,6 +75,14 @@ def discover_subpages(dir_path, url_prefix):
 def build_sitemap():
     site_slugs = load_slugs(ROOT / "links/site/posts.json")
     section_pages = discover_subpages(ROOT / "links/site/section", "/links/site/section/")
+    # Some sections (e.g. idiomy) additionally get dedicated per-language
+    # subpages one level deeper (links/site/section/idiomy/angliyskiy/, …) –
+    # pick those up too, for any section that has them.
+    for section_page in list(section_pages):
+        section_key = section_page.strip("/").rsplit("/", 1)[-1]
+        section_pages += discover_subpages(
+            ROOT / "links/site/section" / section_key, f"/links/site/section/{section_key}/"
+        )
     golosovania_pages = discover_subpages(ROOT / "golosovania", "/golosovania/")
 
     lines = [
