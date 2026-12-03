@@ -105,6 +105,9 @@
       ],
       "норвегия": [
         "poslevirkoly"
+      ],
+      "ЮАР": [
+        "robokop"
       ]
     }
   },
@@ -168,7 +171,8 @@
       "zolotyeyabloki",
       "tsyts",
       "tost",
-      "vaflirovat"
+      "vaflirovat",
+      "kivirdak"
     ]
   },
   "yazyki": {
@@ -506,7 +510,9 @@
         "klyuvszadi",
         "kakubityi",
         "privetpoka",
-        "mugroza"
+        "mugroza",
+        "pernatye",
+        "nedopolovina"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -517,7 +523,8 @@
         "kost",
         "ktoeto",
         "podsnezhnik",
-        "buhgalteribyustgalter"
+        "buhgalteribyustgalter",
+        "nedopolovina"
       ],
       "норвежский": [
         "pitsy",
@@ -555,7 +562,8 @@
         "letobabok",
         "slavyanskiyavgust",
         "privetpoka",
-        "muhiislony"
+        "muhiislony",
+        "nedopolovina"
       ],
       "португальский": [
         "kafune",
@@ -580,7 +588,8 @@
         "shahimat",
         "ubityienot",
         "tsyts",
-        "okayannyepravila"
+        "okayannyepravila",
+        "kivirdak"
       ],
       "сербский": [
         "srpskopismo",
@@ -637,7 +646,9 @@
         "zont",
         "germanizmi",
         "letobabok",
-        "slavyanskiyavgust"
+        "slavyanskiyavgust",
+        "obadva",
+        "orientiruemsya"
       ],
       "фарси": [
         "lyuboviorgany",
@@ -840,6 +851,12 @@
       ],
       "каракалпакский": [
         "sobralsyaiushyol"
+      ],
+      "маори": [
+        "kivirdak"
+      ],
+      "чувашский": [
+        "sempyatnitsnanedele"
       ]
     }
   },
@@ -919,7 +936,8 @@
       "toporimolotok",
       "tsyts",
       "okayannyepravila",
-      "mugroza"
+      "mugroza",
+      "pernatye"
     ]
   },
   "lingvistika": {
@@ -1099,7 +1117,8 @@
         "spuskatshtany",
         "vtulussovoi",
         "kakubityi",
-        "mugroza"
+        "mugroza",
+        "pernatye"
       ],
       "норвежский": [
         "dvuhnezaitsev",
@@ -1291,7 +1310,8 @@
       "baget",
       "zolotyeyabloki",
       "tost",
-      "vaflirovat"
+      "vaflirovat",
+      "kivirdak"
     ]
   },
   "rasteniya": {
@@ -1341,7 +1361,8 @@
       "perebor",
       "korollev",
       "muhiislony",
-      "mugroza"
+      "mugroza",
+      "kivirdak"
     ]
   },
   "sport": {
