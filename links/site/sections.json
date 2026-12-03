@@ -329,7 +329,12 @@
         "moyushchiymedved",
         "ktoeto",
         "podsnezhnik",
-        "buhgalteribyustgalter"
+        "buhgalteribyustgalter",
+        "germanskayasmes",
+        "kost",
+        "metamorfozy",
+        "nedopolovina",
+        "zont"
       ],
       "греческий": [
         "kak-dela",
@@ -730,7 +735,8 @@
         "kak-dela",
         "lesglubokiy",
         "adygiicherkesy",
-        "tsenaibol"
+        "tsenaibol",
+        "adygiisvadba"
       ],
       "чеченский": [
         "chechenskost"
@@ -1243,6 +1249,9 @@
       "шведский": [
         "muhiislony",
         "mugroza"
+      ],
+      "голландский": [
+        "metamorfozy"
       ]
     }
   },
