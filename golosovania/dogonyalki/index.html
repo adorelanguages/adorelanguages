@@ -133,16 +133,29 @@
     overflow: hidden;
   }
 
-  /* Страница шире обычной, чтобы два столбца ответов поместились рядом;
-     шапка, текст и форма – в привычной ширине 640px по центру. */
+  /* Страница шире обычной (940px), чтобы два столбца ответов поместились рядом;
+     шапка, текст и форма – той же ширины, что и результаты. */
   .wrap.wide { max-width: 940px; }
-  .narrow { max-width: 640px; margin: 0 auto; }
 
+  .results-title {
+    font-size: 1.8em;
+    text-align: center;
+    margin: 30px 0 0;
+  }
+  .submit-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .submit-row .status-msg {
+    margin-top: 0;
+  }
   .results-cols {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0 24px;
-    margin-top: 26px;
+    margin-top: 18px;
   }
   @media (max-width: 720px) {
     .results-cols { grid-template-columns: 1fr; gap: 18px; }
@@ -292,7 +305,6 @@
   <p class="lead">Как в твоём детстве называли догонялки и того, кто догоняет? Напиши – и укажи, где это было.</p>
 
   <div class="submit-box" id="submit-box">
-    <h2>Добавить свой ответ</h2>
     <label class="field-label" for="game-input">Как называлась игра</label>
     <input type="text" class="text-input" id="game-input" maxlength="40" placeholder="Например: салки, ляпы, догонялки..." autocomplete="off">
     <label class="field-label" for="catcher-input">Как называли того, кто догоняет</label>
@@ -303,11 +315,15 @@
       <label for="website-input">Не заполняй это поле</label>
       <input type="text" id="website-input" tabindex="-1" autocomplete="off">
     </div>
-    <button class="btn" id="submit-btn" onclick="submitEntry()">Отправить</button>
-    <div class="status-msg" id="submit-status"></div>
+    <div class="submit-row">
+      <button class="btn" id="submit-btn" onclick="submitEntry()">Отправить</button>
+      <div class="status-msg" id="submit-status"></div>
+    </div>
   </div>
 
 </div>
+
+  <h2 class="results-title">Результаты опроса</h2>
 
   <div class="results-cols">
     <section>
