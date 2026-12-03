@@ -173,7 +173,8 @@
       "tost",
       "vaflirovat",
       "kivirdak",
-      "pritormozi"
+      "pritormozi",
+      "konforka"
     ]
   },
   "yazyki": {
@@ -264,7 +265,8 @@
         "muhiislony",
         "audism",
         "tost",
-        "pritormozi"
+        "pritormozi",
+        "raznyigarri"
       ],
       "арабский": [
         "pustynyasahara",
@@ -334,7 +336,8 @@
         "kost",
         "metamorfozy",
         "nedopolovina",
-        "zont"
+        "zont",
+        "konforka"
       ],
       "греческий": [
         "kak-dela",
@@ -532,7 +535,8 @@
         "ktoeto",
         "podsnezhnik",
         "buhgalteribyustgalter",
-        "nedopolovina"
+        "nedopolovina",
+        "konforka"
       ],
       "норвежский": [
         "pitsy",
@@ -597,7 +601,8 @@
         "ubityienot",
         "tsyts",
         "okayannyepravila",
-        "kivirdak"
+        "kivirdak",
+        "konforka"
       ],
       "сербский": [
         "srpskopismo",
@@ -946,7 +951,8 @@
       "tsyts",
       "okayannyepravila",
       "mugroza",
-      "pernatye"
+      "pernatye",
+      "konforka"
     ]
   },
   "lingvistika": {
@@ -1287,7 +1293,8 @@
       "alipapa",
       "netlenka",
       "ochepyatki",
-      "unesyonnyevetrom"
+      "unesyonnyevetrom",
+      "raznyigarri"
     ]
   },
   "edanapitki": {
