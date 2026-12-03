@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/all/</loc>
-    <lastmod>2026-12-03T15:02:14Z</lastmod>
+    <lastmod>2026-12-03T17:45:00Z</lastmod>
   </url>
   <url>
     <loc>https://adorelanguages.com/links/fb/</loc>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/etimologiya/</loc>
-    <lastmod>2026-12-03T15:02:14Z</lastmod>
+    <lastmod>2026-12-03T17:45:00Z</lastmod>
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/idiomy/</loc>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/illyustraciiayu/</loc>
-    <lastmod>2026-12-03T14:54:26Z</lastmod>
+    <lastmod>2026-12-03T17:45:00Z</lastmod>
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/interaktivnyeposty/</loc>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/knigi/</loc>
-    <lastmod>2026-11-30T23:32:14Z</lastmod>
+    <lastmod>2026-12-03T17:45:00Z</lastmod>
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/lingvistika/</loc>
@@ -96,7 +96,7 @@
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/yazyki/</loc>
-    <lastmod>2026-12-03T15:31:55Z</lastmod>
+    <lastmod>2026-12-03T17:45:00Z</lastmod>
   </url>
   <url>
     <loc>https://adorelanguages.com/links/site/section/zagadki/</loc>
@@ -116,6 +116,10 @@
   </url>
 
   <!-- Golosovania pages -->
+  <url>
+    <loc>https://adorelanguages.com/golosovania/dogonyalki/</loc>
+    <lastmod>2026-12-03T23:09:26+01:00</lastmod>
+  </url>
   <url>
     <loc>https://adorelanguages.com/golosovania/hitlist/</loc>
     <lastmod>2026-10-31T15:22:17+01:00</lastmod>
@@ -492,7 +496,7 @@
   </url>
   <url>
     <loc>https://adorelanguages.com/site/odnimslovom/</loc>
-    <lastmod>2026-11-30T00:59:17+01:00</lastmod>
+    <lastmod>2026-12-03T23:09:26+01:00</lastmod>
   </url>
   <url>
     <loc>https://adorelanguages.com/site/listopad/</loc>
@@ -1681,6 +1685,10 @@
   <url>
     <loc>https://adorelanguages.com/site/konforka/</loc>
     <lastmod>2026-12-03T18:44:37+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://adorelanguages.com/site/dogonyalki/</loc>
+    <lastmod>2026-12-03T23:09:26+01:00</lastmod>
   </url>
 
 </urlset>
