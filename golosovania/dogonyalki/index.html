@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Догонялки – Обожаю Языки</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Опрос к посту «Догонялки»: как в твоём детстве называли догонялки (салки, ляпы, баши…) и того, кто догоняет (вода, галя…), и где это было. Ответы читателей, сгруппированные по вариантам и местам.">
+<link rel="canonical" href="https://adorelanguages.com/golosovania/dogonyalki/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+<style>
+  @font-face { font-family: 'Factora'; src: url('/FACTORA-REGULAR.OTF'); font-weight: normal; }
+  @font-face { font-family: 'Factora'; src: url('/FACTORA-BOLD.OTF'); font-weight: bold; }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: 'Factora', Georgia, serif;
+    background: #ffffff;
+    color: rgb(45, 44, 91);
+    padding: 40px 20px 80px;
+    margin: 0;
+  }
+
+  .wrap { max-width: 640px; margin: 0 auto; }
+
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+
+  .home-button {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: rgb(45, 44, 91);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+  .home-button svg { display: block; }
+
+  h1 {
+    font-size: 1.8em;
+    margin: 0;
+    text-align: center;
+    flex: 1;
+    padding: 0 12px;
+  }
+
+  .thumb-link {
+    display: block;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .thumb {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    box-shadow: 0 2px 8px rgba(45,44,91,0.25);
+    transition: transform 0.15s ease;
+  }
+  .thumb-link:hover .thumb {
+    transform: scale(1.03);
+  }
+
+  .lightbox-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(20,19,40,0.85);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 999;
+    cursor: pointer;
+  }
+  .lightbox-overlay.visible {
+    display: flex;
+  }
+  .lightbox-overlay img {
+    max-width: 92vw;
+    max-height: 90vh;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+
+  p.lead {
+    font-size: 1.05em;
+    line-height: 1.5;
+    margin: 0 0 8px;
+  }
+
+  .submit-box {
+    background: rgb(244,244,255);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 8px;
+  }
+
+  .submit-box h2 {
+    font-size: 1.1em;
+    margin: 0 0 12px;
+  }
+
+  .field-label {
+    display: block;
+    font-size: 0.95em;
+    font-weight: bold;
+    margin: 0 0 4px;
+  }
+
+  .text-input {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 1em;
+    font-family: 'Factora', Georgia, serif;
+    color: rgb(45,44,91);
+    background: #fff;
+    border: 2px solid rgb(45,44,91);
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 12px;
+  }
+
+  /* поле-ловушка для ботов: людям не видно */
+  .hp-field {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  /* Страница шире обычной, чтобы два столбца ответов поместились рядом;
+     шапка, текст и форма – в привычной ширине 640px по центру. */
+  .wrap.wide { max-width: 940px; }
+  .narrow { max-width: 640px; margin: 0 auto; }
+
+  .results-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 24px;
+    margin-top: 26px;
+  }
+  @media (max-width: 720px) {
+    .results-cols { grid-template-columns: 1fr; gap: 18px; }
+  }
+  .results-cols h2 {
+    font-size: 1.15em;
+    margin: 0 0 6px;
+  }
+
+  .summary {
+    font-size: 0.95em;
+    opacity: 0.8;
+    margin: 0 0 12px;
+  }
+
+  .variant-card {
+    border: 1px solid rgb(230,229,240);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  .variant-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .variant-name {
+    font-size: 1.15em;
+    font-weight: bold;
+  }
+  .variant-count {
+    font-weight: normal;
+    white-space: nowrap;
+  }
+  .variant-places {
+    margin: 6px 0 0;
+    line-height: 1.5;
+    font-size: 0.95em;
+  }
+  .variant-places .no-place {
+    opacity: 0.65;
+  }
+  .same-btn {
+    flex-shrink: 0;
+    font-family: 'Factora', Georgia, serif;
+    font-size: 0.85em;
+    font-weight: bold;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 2px solid rgb(45,44,91);
+    background: #fff;
+    color: rgb(45,44,91);
+    cursor: pointer;
+  }
+  .same-btn:hover { background: rgb(244,244,255); }
+  .same-form {
+    margin-top: 10px;
+  }
+  .same-form .text-input {
+    margin-bottom: 8px;
+  }
+
+
+  .btn {
+    font-family: 'Factora', Georgia, serif;
+    font-size: 0.95em;
+    font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 999px;
+    border: none;
+    background: rgb(45,44,91);
+    color: #fff;
+    cursor: pointer;
+    transition: opacity 0.15s;
+  }
+  .btn:hover { opacity: 0.85; }
+  .btn:disabled { opacity: 0.5; cursor: default; }
+
+  .status-msg {
+    margin-top: 10px;
+    font-size: 0.9em;
+  }
+  .status-msg.ok { color: #2f7d4f; }
+  .status-msg.err { color: #b33; }
+
+
+  .empty, .loading {
+    font-size: 0.95em;
+    opacity: 0.7;
+    margin-top: 8px;
+  }
+
+  .to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: rgb(45, 44, 91);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3em;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(45, 44, 91, 0.35);
+    opacity: 0;
+    transform: translateY(90px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .to-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+<!-- nostat: служебные заходы с ?nostat=1 не считаются в GoatCounter (см. CONTRIBUTING.md) -->
+<script>
+(function () {
+  try {
+    var marked = /[?&]nostat(=|&|#|$)/.test(location.search);
+    if (marked) sessionStorage.setItem('nostat', '1');
+    if (marked || sessionStorage.getItem('nostat') === '1') {
+      window.goatcounter = window.goatcounter || {};
+      window.goatcounter.no_onload = true;
+      window.goatcounter.no_events = true;
+      window.__nostat = true;
+    }
+  } catch (e) {}
+})();
+</script>
+</head>
+
+<body>
+<div class="wrap wide">
+<div class="narrow">
+
+  <div class="topbar">
+    <a class="thumb-link" id="thumb-link">
+      <img class="thumb" src="/images/posts/dogonyalki.png" alt="Догонялки – миниатюра поста, нажми, чтобы увеличить">
+    </a>
+    <h1 id="title">Догонялки</h1>
+    <a class="home-button" href="https://adorelanguages.com" aria-label="На главную страницу"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M3 11.5L12 4l9 7.5" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10v9a1 1 0 0 0 1 1H10a.5.5 0 0 0 .5-.5V15a1.5 1.5 0 0 1 3 0v4.5a.5.5 0 0 0 .5.5h3.5a1 1 0 0 0 1-1v-9" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+
+  <p class="lead">Как в твоём детстве называли догонялки и того, кто догоняет? Напиши – и укажи, где это было.</p>
+
+  <div class="submit-box" id="submit-box">
+    <h2>Добавить свой ответ</h2>
+    <label class="field-label" for="game-input">Как называлась игра</label>
+    <input type="text" class="text-input" id="game-input" maxlength="40" placeholder="Например: салки, ляпы, догонялки..." autocomplete="off">
+    <label class="field-label" for="catcher-input">Как называли того, кто догоняет</label>
+    <input type="text" class="text-input" id="catcher-input" maxlength="40" placeholder="Например: вода, водящий..." autocomplete="off">
+    <label class="field-label" for="place-input">Где это было</label>
+    <input type="text" class="text-input" id="place-input" maxlength="60" placeholder="город или регион, страна" autocomplete="off">
+    <div class="hp-field" aria-hidden="true">
+      <label for="website-input">Не заполняй это поле</label>
+      <input type="text" id="website-input" tabindex="-1" autocomplete="off">
+    </div>
+    <button class="btn" id="submit-btn" onclick="submitEntry()">Отправить</button>
+    <div class="status-msg" id="submit-status"></div>
+  </div>
+
+</div>
+
+  <div class="results-cols">
+    <section>
+      <h2>Как называли игру</h2>
+      <div id="results-game"><p class="loading">Загружаю ответы…</p></div>
+    </section>
+    <section>
+      <h2>Как называли того, кто догоняет</h2>
+      <div id="results-catcher"><p class="loading">Загружаю ответы…</p></div>
+    </section>
+  </div>
+
+</div>
+
+<a href="#" class="to-top" id="to-top" aria-label="Наверх">↑</a>
+
+<div class="lightbox-overlay" id="lightbox-overlay">
+  <img src="/images/posts/dogonyalki.png" alt="Догонялки">
+</div>
+
+<script>
+  const thumbLink = document.getElementById('thumb-link');
+  const lightbox = document.getElementById('lightbox-overlay');
+  thumbLink.addEventListener('click', (e) => {
+    e.preventDefault();
+    lightbox.classList.add('visible');
+  });
+  lightbox.addEventListener('click', () => {
+    lightbox.classList.remove('visible');
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') lightbox.classList.remove('visible');
+  });
+
+  const POLL_ID = 'dogonyalki';
+  const API_URL = 'https://script.google.com/macros/s/AKfycbwo0yIv4Fa69mDJJKjdn3w-cUJsvP-XCCJnSAeydgvMBuFhVRxS2qo8fmUk3n3hqBNHjA/exec';
+  const COUNT_KEY = 'adore_entries_' + POLL_ID;
+  const MAX_PER_DEVICE = 3;
+
+  let entries = [];      // [{game, catcher, place}] – сырые ответы из таблицы
+  let pendingRequests = 0;
+
+  function getCount() {
+    try { return parseInt(localStorage.getItem(COUNT_KEY) || '0', 10) || 0; } catch (e) { return 0; }
+  }
+  function incCount() {
+    try { localStorage.setItem(COUNT_KEY, String(getCount() + 1)); } catch (e) {}
+  }
+  function limitReached() { return getCount() >= MAX_PER_DEVICE; }
+
+  // Склейка написаний: регистр, ё/е, кавычки и знаки по краям, лишние пробелы.
+  function normWord(s) {
+    return (s || '').toString().toLowerCase().replace(/ё/g, 'е')
+      .replace(/[«»"„“”'`]/g, '').replace(/\s+/g, ' ')
+      .replace(/^[\s.,;:!?()\-–]+|[\s.,;:!?()\-–]+$/g, '').trim();
+  }
+  function normPlace(s) {
+    return normWord(s).replace(/^(г\.|гор\.|город)\s*/, '').trim();
+  }
+  function cleanDisplay(s) {
+    return (s || '').toString().replace(/[«»"„“”]/g, '').replace(/\s+/g, ' ')
+      .replace(/^[\s.,;:!?()\-–]+|[\s.,;:!?()\-–]+$/g, '').trim();
+  }
+  // самое частое написание группы
+  function topForm(counter) {
+    let best = '', n = -1;
+    Object.keys(counter).forEach(k => { if (counter[k] > n) { best = k; n = counter[k]; } });
+    return best;
+  }
+
+  function groupBy(field) {
+    const groups = {};
+    entries.forEach(e => {
+      const raw = cleanDisplay(e[field]);
+      const key = normWord(raw);
+      if (!key) return;
+      if (!groups[key]) groups[key] = { key: key, forms: {}, count: 0, places: {}, noPlace: 0 };
+      const g = groups[key];
+      g.count++;
+      const form = raw.toLowerCase();
+      g.forms[form] = (g.forms[form] || 0) + 1;
+      const praw = cleanDisplay(e.place).replace(/^(г\.|гор\.|город)\s*/i, '');
+      const pkey = normPlace(praw);
+      if (!pkey) { g.noPlace++; return; }
+      if (!g.places[pkey]) g.places[pkey] = { forms: {}, count: 0 };
+      g.places[pkey].count++;
+      g.places[pkey].forms[praw] = (g.places[pkey].forms[praw] || 0) + 1;
+    });
+    return Object.values(groups).sort((a, b) => b.count - a.count || a.key.localeCompare(b.key, 'ru'));
+  }
+
+  function render() {
+    renderColumn('game');
+    renderColumn('catcher');
+  }
+
+  function renderColumn(field) {
+    const box = document.getElementById('results-' + field);
+    box.innerHTML = '';
+    const groups = groupBy(field);
+
+    const summary = document.createElement('p');
+    summary.className = 'summary';
+    summary.textContent = 'Ответов: ' + groups.reduce((s, g) => s + g.count, 0) + '. Вариантов: ' + groups.length + '.';
+    box.appendChild(summary);
+
+    if (!groups.length) {
+      const p = document.createElement('p');
+      p.className = 'empty';
+      p.textContent = 'Пока нет ответов – стань первым!';
+      box.appendChild(p);
+      return;
+    }
+
+    groups.forEach(g => {
+      const card = document.createElement('div');
+      card.className = 'variant-card';
+
+      const top = document.createElement('div');
+      top.className = 'variant-top';
+      const name = document.createElement('span');
+      name.className = 'variant-name';
+      name.textContent = topForm(g.forms) + ' ';
+      const cnt = document.createElement('span');
+      cnt.className = 'variant-count';
+      cnt.textContent = '(' + g.count + ')';
+      name.appendChild(cnt);
+      top.appendChild(name);
+      if (!limitReached()) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'same-btn';
+        btn.textContent = 'У нас тоже так';
+        btn.addEventListener('click', () => openSameForm(card, btn, topForm(g.forms), field));
+        top.appendChild(btn);
+      }
+      card.appendChild(top);
+
+      const places = document.createElement('p');
+      places.className = 'variant-places';
+      const plist = Object.values(g.places).sort((a, b) => b.count - a.count || topForm(a.forms).localeCompare(topForm(b.forms), 'ru'));
+      plist.forEach((p, i) => {
+        if (i) places.appendChild(document.createTextNode(' · '));
+        places.appendChild(document.createTextNode(topForm(p.forms) + (p.count > 1 ? ' (' + p.count + ')' : '')));
+      });
+      if (g.noPlace) {
+        const np = document.createElement('span');
+        np.className = 'no-place';
+        np.textContent = (plist.length ? ' · ' : '') + 'без места: ' + g.noPlace;
+        places.appendChild(np);
+      }
+      card.appendChild(places);
+      box.appendChild(card);
+    });
+  }
+
+  function openSameForm(card, btn, value, field) {
+    btn.remove();
+    const form = document.createElement('div');
+    form.className = 'same-form';
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.className = 'text-input';
+    input.maxLength = 60;
+    input.placeholder = 'город или регион, страна';
+    const send = document.createElement('button');
+    send.type = 'button';
+    send.className = 'btn';
+    send.textContent = 'Добавить';
+    const status = document.createElement('div');
+    status.className = 'status-msg';
+    form.appendChild(input);
+    form.appendChild(send);
+    form.appendChild(status);
+    card.appendChild(form);
+    input.focus();
+    const go = () => {
+      const place = input.value.trim();
+      if (!place) { status.textContent = 'Напиши, где это было.'; status.className = 'status-msg err'; return; }
+      const entry = { game: '', catcher: '', place: place };
+      entry[field] = value;
+      send.disabled = true;
+      sendEntry(entry, status, () => { send.disabled = false; });
+    };
+    send.addEventListener('click', go);
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
+  }
+
+  function sendEntry(entry, status, onFail) {
+    if (limitReached()) {
+      status.textContent = 'С одного устройства можно добавить не больше ' + MAX_PER_DEVICE + ' ответов. Спасибо!';
+      status.className = 'status-msg err';
+      if (onFail) onFail();
+      return;
+    }
+    status.textContent = 'Отправляю…';
+    status.className = 'status-msg';
+    pendingRequests++;
+    fetch(API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({
+        action: 'submit_entry', poll: POLL_ID,
+        game: entry.game, catcher: entry.catcher, place: entry.place,
+        website: document.getElementById('website-input').value
+      })
+    })
+      .then(r => r.json())
+      .then(data => {
+        if (data.ok) {
+          incCount();
+          entries.push({ game: entry.game, catcher: entry.catcher, place: entry.place });
+          status.textContent = 'Спасибо! Твой ответ уже в списке.';
+          status.className = 'status-msg ok';
+          updateLimitState();
+          setTimeout(render, 1200);
+        } else {
+          status.textContent = data.error === 'busy'
+            ? 'Сейчас слишком много ответов сразу, попробуй через пару минут.'
+            : 'Что-то пошло не так, попробуй ещё раз.';
+          status.className = 'status-msg err';
+          if (onFail) onFail();
+        }
+      })
+      .catch(() => {
+        status.textContent = 'Не удалось отправить, попробуй ещё раз.';
+        status.className = 'status-msg err';
+        if (onFail) onFail();
+      })
+      .finally(() => { pendingRequests--; });
+  }
+
+  function submitEntry() {
+    const game = document.getElementById('game-input');
+    const catcher = document.getElementById('catcher-input');
+    const place = document.getElementById('place-input');
+    const status = document.getElementById('submit-status');
+    if (!game.value.trim() && !catcher.value.trim()) {
+      status.textContent = 'Заполни хотя бы одно из первых двух полей.';
+      status.className = 'status-msg err';
+      return;
+    }
+    const btn = document.getElementById('submit-btn');
+    btn.disabled = true;
+    sendEntry({ game: game.value.trim(), catcher: catcher.value.trim(), place: place.value.trim() }, status, () => { btn.disabled = false; });
+    // поля очищаем только после успешной отправки
+    const check = setInterval(() => {
+      if (status.className.indexOf('ok') !== -1) {
+        game.value = ''; catcher.value = ''; place.value = '';
+        btn.disabled = false;
+        clearInterval(check);
+      } else if (status.className.indexOf('err') !== -1) {
+        clearInterval(check);
+      }
+    }, 200);
+  }
+
+  function updateLimitState() {
+    if (!limitReached()) return;
+    const box = document.getElementById('submit-box');
+    box.innerHTML = '<h2>Спасибо!</h2><p class="summary">С одного устройства можно добавить до ' + MAX_PER_DEVICE + ' ответов – твои уже в списке ниже.</p>';
+  }
+
+  function loadEntries() {
+    if (pendingRequests > 0) return;
+    fetch(`${API_URL}?action=get_entries&poll=${encodeURIComponent(POLL_ID)}&_=${Date.now()}`, { cache: 'no-store' })
+      .then(r => r.json())
+      .then(data => {
+        if (data.ok) {
+          const fresh = data.entries || [];
+          if (JSON.stringify(fresh) === JSON.stringify(entries) && document.querySelector('.variant-card')) return;
+          entries = fresh;
+          // не перерисовывать, пока кто-то вписывает город в «У нас тоже так»
+          if (document.querySelector('.same-form')) return;
+          render();
+        } else {
+          ['game', 'catcher'].forEach(f => { document.getElementById('results-' + f).innerHTML = '<p class="empty">Не удалось загрузить ответы.</p>'; });
+        }
+      })
+      .catch(() => {
+        ['game', 'catcher'].forEach(f => { document.getElementById('results-' + f).innerHTML = '<p class="empty">Не удалось загрузить ответы.</p>'; });
+      });
+  }
+
+  updateLimitState();
+  loadEntries();
+  setInterval(loadEntries, 30000);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') loadEntries();
+  });
+</script>
+
+<script>
+  const toTopBtn = document.getElementById('to-top');
+  window.addEventListener('scroll', () => {
+    toTopBtn.classList.toggle('visible', window.scrollY > 300);
+  });
+  function scrollToTop(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  toTopBtn.addEventListener('click', scrollToTop);
+  toTopBtn.addEventListener('touchend', scrollToTop);
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5e23ae9ee4d4676a54181e8052d5ca0"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- GoatCounter Web Analytics --><script data-goatcounter="https://adorelanguages.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- End GoatCounter Web Analytics -->
+</body>
+</html>

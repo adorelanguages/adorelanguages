@@ -602,7 +602,8 @@
         "tsyts",
         "okayannyepravila",
         "kivirdak",
-        "konforka"
+        "konforka",
+        "dogonyalki"
       ],
       "сербский": [
         "srpskopismo",
@@ -952,7 +953,8 @@
       "okayannyepravila",
       "mugroza",
       "pernatye",
-      "konforka"
+      "konforka",
+      "dogonyalki"
     ]
   },
   "lingvistika": {
@@ -1411,7 +1413,8 @@
     "title": "Интерактивные посты",
     "slugs": [
       "oksyumoronyvminiatyurishche",
-      "odnimslovom"
+      "odnimslovom",
+      "dogonyalki"
     ]
   }
 }
