@@ -337,22 +337,28 @@
   function limitReached() { return getCount() >= MAX_PER_DEVICE; }
 
   // Склейка написаний: регистр, ё/е, кавычки и знаки по краям, лишние пробелы.
+  // Ключ для склейки: регистр, ё/е, ударения, все знаки препинания и скобки не учитываются.
   function normWord(s) {
-    return (s || '').toString().toLowerCase().replace(/ё/g, 'е')
-      .replace(/[«»"„“”'`]/g, '').replace(/\s+/g, ' ')
-      .replace(/^[\s.,;:!?()\-–]+|[\s.,;:!?()\-–]+$/g, '').trim();
+    return (s || '').toString().toLowerCase().replace(/ё/g, 'е').replace(/\u0301/g, '')
+      .replace(/[«»"„“”'`.,;:!?()\[\]\-–—\/]/g, ' ').replace(/\s+/g, ' ').trim();
   }
   function normPlace(s) {
-    return normWord(s).replace(/^(г\.|гор\.|город)\s*/, '').trim();
+    return normWord(s).replace(/^(г|гор|город)\s+/, '').trim();
   }
+  // Показываемый текст: убираем только кавычки, лишние пробелы и запятые/тире по краям;
+  // скобки, точки и вопросительные знаки остаются, как их написал читатель.
   function cleanDisplay(s) {
     return (s || '').toString().replace(/[«»"„“”]/g, '').replace(/\s+/g, ' ')
-      .replace(/^[\s.,;:!?()\-–]+|[\s.,;:!?()\-–]+$/g, '').trim();
+      .replace(/^[\s,;:\-–]+|[\s,;:\-–]+$/g, '').trim();
   }
   // самое частое написание группы
+  // при равенстве – вариант без «?» и «!» (например, «догонялки», а не «догонялки?»)
   function topForm(counter) {
+    const marks = k => (k.match(/[?!]/g) || []).length;
     let best = '', n = -1;
-    Object.keys(counter).forEach(k => { if (counter[k] > n) { best = k; n = counter[k]; } });
+    Object.keys(counter).forEach(k => {
+      if (counter[k] > n || (counter[k] === n && marks(k) < marks(best))) { best = k; n = counter[k]; }
+    });
     return best;
   }
 
