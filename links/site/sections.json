@@ -101,7 +101,8 @@
         "pavlova"
       ],
       "германия": [
-        "yazykdlyavseh"
+        "yazykdlyavseh",
+        "ambar"
       ],
       "норвегия": [
         "poslevirkoly"
@@ -175,7 +176,8 @@
       "kivirdak",
       "pritormozi",
       "konforka",
-      "zhalyuzi"
+      "zhalyuzi",
+      "polozhenieobyazyvaet"
     ]
   },
   "yazyki": {
@@ -527,7 +529,8 @@
         "privetpoka",
         "mugroza",
         "pernatye",
-        "nedopolovina"
+        "nedopolovina",
+        "ambar"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -608,7 +611,8 @@
         "kivirdak",
         "konforka",
         "dogonyalki",
-        "zhalyuzi"
+        "zhalyuzi",
+        "omonimy"
       ],
       "сербский": [
         "srpskopismo",
@@ -733,7 +737,8 @@
         "baget",
         "privetpoka",
         "vaflirovat",
-        "zhalyuzi"
+        "zhalyuzi",
+        "polozhenieobyazyvaet"
       ],
       "хорватский": [
         "listopad",
@@ -994,7 +999,8 @@
       "afrikanskoe",
       "hotetlyubit",
       "schitaemyazyki",
-      "vdohi"
+      "vdohi",
+      "omonimy"
     ]
   },
   "igraslov": {
@@ -1037,7 +1043,9 @@
       "nedostayushchayapolovinka",
       "vyhodnye",
       "holitileleyat",
-      "silushkabogatyrskaya"
+      "silushkabogatyrskaya",
+      "nasheekrestik",
+      "omonimy"
     ]
   },
   "zagadki": {
@@ -1343,7 +1351,8 @@
       "zolotyeyabloki",
       "tost",
       "vaflirovat",
-      "kivirdak"
+      "kivirdak",
+      "nikapustysebe"
     ]
   },
   "rasteniya": {
