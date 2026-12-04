@@ -443,6 +443,45 @@ def apply_to_file(path, posts_with_langs, new_script):
     return False
 
 
+# Отдельные языковые страницы идиом (links/site/section/idiomy/<слаг>/) – список карточек на них
+# тоже должен пополняться автоматически при каждом новом посте этого языка (добавлено 05.12.2026:
+# до этого карточки на этих страницах были статичными, и новые посты на них не появлялись).
+# Какие страницы есть и для какого языка – берётся из объекта LANG_PAGES в
+# links/site/section/idiomy/index.html (единственный источник истины, его правят вручную при
+# создании новой языковой страницы). Меняется только <div class="grid" id="post-grid">.
+LANG_PAGES_RE = re.compile(r"'([^']+)':\s*\{\s*url:\s*'(/links/site/section/idiomy/[^']+/)'")
+
+
+def lang_page_card(post):
+    slug = post["slug"]
+    alt = html.escape(post["title"], quote=True)
+    return (
+        f'<a class="card" data-bg="{post["bg"]}" href="/site/{slug}/">'
+        f'<img src="/images/posts/{slug}.png" alt="{alt}" loading="lazy">'
+        f"</a>"
+    )
+
+
+def update_idiom_language_pages(posts, sections):
+    changed = []
+    index_text = (ROOT / "links/site/section/idiomy/index.html").read_text(encoding="utf-8")
+    languages = sections["idiomy"]["languages"]
+    for lang, url in LANG_PAGES_RE.findall(index_text):
+        path = ROOT / url.lstrip("/") / "index.html"
+        if not path.exists():
+            raise RuntimeError(f"{path}: языковая страница из LANG_PAGES не найдена")
+        slugs = set(languages.get(lang, []))
+        cards = "".join(lang_page_card(p) for p in posts if p["slug"] in slugs)
+        text = path.read_text(encoding="utf-8")
+        new_text, n = GRID_RE.subn(f'<div class="grid" id="post-grid">{cards}</div>', text, count=1)
+        if n != 1:
+            raise RuntimeError(f"{path}: post-grid div not found/not unique")
+        if new_text != text:
+            path.write_text(new_text, encoding="utf-8")
+            changed.append(str(path.relative_to(ROOT)))
+    return changed
+
+
 def main():
     posts = load_json("links/site/posts.json")
     sections = load_json("links/site/sections.json")
@@ -475,6 +514,8 @@ def main():
         path = ROOT / f"links/site/section/{key}/index.html"
         if apply_to_file(path, posts_with_langs, new_script):
             changed.append(str(path.relative_to(ROOT)))
+
+    changed += update_idiom_language_pages(posts, sections)
 
     if changed:
         print("Updated:")
