@@ -65,7 +65,8 @@
         "tseluyu"
       ],
       "швейцария": [
-        "latinskayashveytsariya"
+        "latinskayashveytsariya",
+        "retoromanskiy"
       ],
       "швеция": [
         "synkarla",
@@ -109,6 +110,9 @@
       ],
       "ЮАР": [
         "robokop"
+      ],
+      "франция": [
+        "yankaizarki"
       ]
     }
   },
@@ -178,7 +182,8 @@
       "konforka",
       "zhalyuzi",
       "polozhenieobyazyvaet",
-      "otkudashum"
+      "otkudashum",
+      "larukav"
     ]
   },
   "yazyki": {
@@ -271,7 +276,9 @@
         "tost",
         "pritormozi",
         "raznyigarri",
-        "zhalyuzi"
+        "zhalyuzi",
+        "yankaizarki",
+        "poangliiskili"
       ],
       "арабский": [
         "pustynyasahara",
@@ -329,7 +336,8 @@
         "stereotipy",
         "udareniya",
         "potselodrug",
-        "muhiislony"
+        "muhiislony",
+        "poangliiskili"
       ],
       "голландский": [
         "dikiiobraz",
@@ -386,7 +394,8 @@
         "tysyachashagov",
         "hotetlyubit",
         "gorki",
-        "pritormozi"
+        "pritormozi",
+        "poangliiskili"
       ],
       "итальянский": [
         "pitsy",
@@ -432,7 +441,9 @@
         "zolotyeyabloki",
         "privetpoka",
         "mutanty",
-        "zhalyuzi"
+        "zhalyuzi",
+        "yankaizarki",
+        "nelegaly"
       ],
       "каталанский": [
         "pitsy",
@@ -532,7 +543,9 @@
         "pernatye",
         "nedopolovina",
         "ambar",
-        "otkudashum"
+        "otkudashum",
+        "yankaizarki",
+        "poangliiskili"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -594,7 +607,8 @@
         "budemzdorovy",
         "vremyaipogoda",
         "bezvolos",
-        "gorki"
+        "gorki",
+        "poangliiskili"
       ],
       "русинский": [
         "kak-dela"
@@ -620,7 +634,8 @@
         "srpskopismo",
         "sukoblyavanie",
         "medovyymesyats",
-        "yazykmamy"
+        "yazykmamy",
+        "yankaizarki"
       ],
       "словацкий": [
         "pitsy",
@@ -740,7 +755,8 @@
         "privetpoka",
         "vaflirovat",
         "zhalyuzi",
-        "polozhenieobyazyvaet"
+        "polozhenieobyazyvaet",
+        "poangliiskili"
       ],
       "хорватский": [
         "listopad",
@@ -770,7 +786,8 @@
         "metamorfozy",
         "podsnezhnik",
         "schitatvoron",
-        "slavyanskiyavgust"
+        "slavyanskiyavgust",
+        "yankaizarki"
       ],
       "шведский": [
         "pitsy",
@@ -887,6 +904,9 @@
       ],
       "чувашский": [
         "sempyatnitsnanedele"
+      ],
+      "ретороманский": [
+        "retoromanskiy"
       ]
     }
   },
@@ -1096,7 +1116,8 @@
         "kriket",
         "kakubityi",
         "muhiislony",
-        "pritormozi"
+        "pritormozi",
+        "poangliiskili"
       ],
       "белорусский": [
         "letobabok"
@@ -1112,7 +1133,8 @@
         "zhechresnicy",
         "kolbasopovodok",
         "schitatvoron",
-        "pritormozi"
+        "pritormozi",
+        "poangliiskili"
       ],
       "итальянский": [
         "dvuhnezaitsev",
@@ -1125,7 +1147,8 @@
         "vozdastsya",
         "zadkadychnye",
         "vnoge",
-        "svinyutebe"
+        "svinyutebe",
+        "nelegaly"
       ],
       "каталанский": [
         "pisatmimotsvetochnogogorshka"
@@ -1157,7 +1180,8 @@
         "vtulussovoi",
         "kakubityi",
         "mugroza",
-        "pernatye"
+        "pernatye",
+        "poangliiskili"
       ],
       "норвежский": [
         "dvuhnezaitsev",
@@ -1211,7 +1235,8 @@
         "kaksobaka",
         "prygatspetuhanaosla",
         "babieleto",
-        "yazykvkarmane"
+        "yazykvkarmane",
+        "poangliiskili"
       ],
       "армянский": [
         "sobakahozyainaneuznaet",
@@ -1260,7 +1285,8 @@
       "венгерский": [
         "vdvuhshagah",
         "potselodrug",
-        "muhiislony"
+        "muhiislony",
+        "poangliiskili"
       ],
       "арабский": [
         "kaksobaka",
@@ -1280,6 +1306,9 @@
       ],
       "голландский": [
         "metamorfozy"
+      ],
+      "португальский": [
+        "poangliiskili"
       ]
     }
   },
@@ -1300,7 +1329,8 @@
       "zagadkaprogoroda",
       "stany",
       "morozhenoe",
-      "vodaizkyolna"
+      "vodaizkyolna",
+      "larukav"
     ]
   },
   "knigi": {
