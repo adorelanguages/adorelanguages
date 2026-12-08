@@ -278,7 +278,8 @@
         "raznyigarri",
         "zhalyuzi",
         "yankaizarki",
-        "poangliiskili"
+        "poangliiskili",
+        "larukav"
       ],
       "арабский": [
         "pustynyasahara",
@@ -395,7 +396,8 @@
         "hotetlyubit",
         "gorki",
         "pritormozi",
-        "poangliiskili"
+        "poangliiskili",
+        "larukav"
       ],
       "итальянский": [
         "pitsy",
@@ -545,7 +547,8 @@
         "ambar",
         "otkudashum",
         "yankaizarki",
-        "poangliiskili"
+        "poangliiskili",
+        "larukav"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -706,7 +709,8 @@
         "udareniya",
         "babieleto",
         "ruoanlaittojuoma",
-        "vilozhki"
+        "vilozhki",
+        "larukav"
       ],
       "французский": [
         "kakashektebe",
@@ -756,7 +760,9 @@
         "vaflirovat",
         "zhalyuzi",
         "polozhenieobyazyvaet",
-        "poangliiskili"
+        "poangliiskili",
+        "larukav",
+        "yankaizarki"
       ],
       "хорватский": [
         "listopad",
@@ -907,6 +913,12 @@
       ],
       "ретороманский": [
         "retoromanskiy"
+      ],
+      "гэльский": [
+        "larukav"
+      ],
+      "словенский": [
+        "larukav"
       ]
     }
   },
