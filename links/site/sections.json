@@ -13,7 +13,8 @@
       "igraho",
       "remontutoni",
       "vodaizkyolna",
-      "asiks"
+      "asiks",
+      "kedy"
     ]
   },
   "osobyeslova": {
@@ -184,7 +185,8 @@
       "polozhenieobyazyvaet",
       "otkudashum",
       "larukav",
-      "svoiilichuzhoi"
+      "svoiilichuzhoi",
+      "mechik"
     ]
   },
   "yazyki": {
@@ -280,7 +282,9 @@
         "zhalyuzi",
         "yankaizarki",
         "poangliiskili",
-        "larukav"
+        "larukav",
+        "zakovyristayas",
+        "obrativnimanie"
       ],
       "арабский": [
         "pustynyasahara",
@@ -339,7 +343,8 @@
         "udareniya",
         "potselodrug",
         "muhiislony",
-        "poangliiskili"
+        "poangliiskili",
+        "dityabezglaza"
       ],
       "голландский": [
         "dikiiobraz",
@@ -398,7 +403,8 @@
         "gorki",
         "pritormozi",
         "poangliiskili",
-        "larukav"
+        "larukav",
+        "obrativnimanie"
       ],
       "итальянский": [
         "pitsy",
@@ -446,7 +452,9 @@
         "mutanty",
         "zhalyuzi",
         "yankaizarki",
-        "nelegaly"
+        "nelegaly",
+        "dityabezglaza",
+        "obrativnimanie"
       ],
       "каталанский": [
         "pitsy",
@@ -549,7 +557,9 @@
         "otkudashum",
         "yankaizarki",
         "poangliiskili",
-        "larukav"
+        "larukav",
+        "dityabezglaza",
+        "obrativnimanie"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -601,7 +611,8 @@
         "slavyanskiyavgust",
         "privetpoka",
         "muhiislony",
-        "nedopolovina"
+        "nedopolovina",
+        "dityabezglaza"
       ],
       "португальский": [
         "kafune",
@@ -640,7 +651,8 @@
         "sukoblyavanie",
         "medovyymesyats",
         "yazykmamy",
-        "yankaizarki"
+        "yankaizarki",
+        "dityabezglaza"
       ],
       "словацкий": [
         "pitsy",
@@ -764,7 +776,8 @@
         "polozhenieobyazyvaet",
         "poangliiskili",
         "larukav",
-        "yankaizarki"
+        "yankaizarki",
+        "dityabezglaza"
       ],
       "хорватский": [
         "listopad",
@@ -879,7 +892,8 @@
         "asiks",
         "alimenty",
         "sobanikuly",
-        "tysyachashagov"
+        "tysyachashagov",
+        "mechik"
       ],
       "тибетский": [
         "sherpa"
@@ -1082,7 +1096,8 @@
       "holitileleyat",
       "silushkabogatyrskaya",
       "nasheekrestik",
-      "omonimy"
+      "omonimy",
+      "velikostrany"
     ]
   },
   "zagadki": {
@@ -1163,7 +1178,8 @@
         "zadkadychnye",
         "vnoge",
         "svinyutebe",
-        "nelegaly"
+        "nelegaly",
+        "dityabezglaza"
       ],
       "каталанский": [
         "pisatmimotsvetochnogogorshka"
@@ -1196,7 +1212,8 @@
         "kakubityi",
         "mugroza",
         "pernatye",
-        "poangliiskili"
+        "poangliiskili",
+        "dityabezglaza"
       ],
       "норвежский": [
         "dvuhnezaitsev",
@@ -1216,7 +1233,8 @@
         "datnedat",
         "vdvuhshagah",
         "letobabok",
-        "muhiislony"
+        "muhiislony",
+        "dityabezglaza"
       ],
       "украинский": [
         "letobabok"
@@ -1251,7 +1269,8 @@
         "prygatspetuhanaosla",
         "babieleto",
         "yazykvkarmane",
-        "poangliiskili"
+        "poangliiskili",
+        "dityabezglaza"
       ],
       "армянский": [
         "sobakahozyainaneuznaet",
@@ -1301,7 +1320,8 @@
         "vdvuhshagah",
         "potselodrug",
         "muhiislony",
-        "poangliiskili"
+        "poangliiskili",
+        "dityabezglaza"
       ],
       "арабский": [
         "kaksobaka",
@@ -1324,6 +1344,9 @@
       ],
       "португальский": [
         "poangliiskili"
+      ],
+      "сербский": [
+        "dityabezglaza"
       ]
     }
   },
@@ -1345,7 +1368,8 @@
       "stany",
       "morozhenoe",
       "vodaizkyolna",
-      "larukav"
+      "larukav",
+      "velikostrany"
     ]
   },
   "knigi": {
@@ -1408,7 +1432,8 @@
     "slugs": [
       "romashka",
       "kartofel",
-      "podsnezhnik"
+      "podsnezhnik",
+      "mechik"
     ]
   },
   "zhivotnye": {
