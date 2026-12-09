@@ -183,7 +183,8 @@
       "zhalyuzi",
       "polozhenieobyazyvaet",
       "otkudashum",
-      "larukav"
+      "larukav",
+      "svoiilichuzhoi"
     ]
   },
   "yazyki": {
@@ -631,7 +632,8 @@
         "konforka",
         "dogonyalki",
         "zhalyuzi",
-        "omonimy"
+        "omonimy",
+        "svoiilichuzhoi"
       ],
       "сербский": [
         "srpskopismo",
@@ -1098,7 +1100,8 @@
       "zagadka",
       "stany",
       "neochevidno",
-      "eponimy"
+      "eponimy",
+      "svoiilichuzhoi"
     ]
   },
   "idiomy": {
