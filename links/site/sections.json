@@ -186,7 +186,9 @@
       "otkudashum",
       "larukav",
       "svoiilichuzhoi",
-      "mechik"
+      "mechik",
+      "inostranki",
+      "nyugimnasiya"
     ]
   },
   "yazyki": {
@@ -644,7 +646,8 @@
         "dogonyalki",
         "zhalyuzi",
         "omonimy",
-        "svoiilichuzhoi"
+        "svoiilichuzhoi",
+        "inostranki"
       ],
       "сербский": [
         "srpskopismo",
@@ -1051,7 +1054,8 @@
       "hotetlyubit",
       "schitaemyazyki",
       "vdohi",
-      "omonimy"
+      "omonimy",
+      "trudneevseh"
     ]
   },
   "igraslov": {
@@ -1477,7 +1481,8 @@
       "muhiislony",
       "mugroza",
       "kivirdak",
-      "koko"
+      "koko",
+      "aguti"
     ]
   },
   "sport": {
