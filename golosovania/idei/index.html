@@ -474,9 +474,12 @@
       box.appendChild(err);
     }
 
-    function finish() {
+    // обычный вид ячейки: текст идеи + кнопки (без похода на сервер)
+    function showStatic() {
       editingId = null;
-      loadIdeas();
+      cell.textContent = idea.text;
+      cell.appendChild(box);
+      showButtons();
     }
 
     function startEdit() {
@@ -497,23 +500,26 @@
       cancel.textContent = 'Отмена';
       box.append(save, cancel);
       area.focus();
-      cancel.addEventListener('click', finish);
+      cancel.addEventListener('click', showStatic);
       save.addEventListener('click', () => {
-        const text = area.value.trim();
+        const text = area.value.replace(/\s+/g, ' ').trim();
         if (!text) { showError('Текст не может быть пустым.'); return; }
-        save.disabled = true;
+        const oldText = idea.text;
+        if (text === oldText) { showStatic(); return; }
+        idea.text = text;
+        showStatic(); // сразу показываем новый текст, сервер отвечает в фоне
+        pendingRequests++;
+        const fail = msg => { idea.text = oldText; showStatic(); showError(msg); };
         postApi({ action: 'edit', id: idea.id, token: token, text: text })
           .then(data => {
-            if (data.ok) { finish(); return; }
-            save.disabled = false;
-            showError(data.error === 'duplicate' ? 'Такая идея уже есть в списке.'
+            if (data.ok) return;
+            if (data.error === 'has_votes') idea.votes = Math.max(idea.votes, 1);
+            fail(data.error === 'duplicate' ? 'Такая идея уже есть в списке – изменения не сохранены.'
               : data.error === 'has_votes' ? 'За идею уже проголосовали – изменить её нельзя.'
               : 'Не получилось сохранить, попробуй ещё раз.');
           })
-          .catch(() => {
-            save.disabled = false;
-            showError('Не получилось сохранить, попробуй ещё раз.');
-          });
+          .catch(() => fail('Не получилось сохранить, попробуй ещё раз.'))
+          .finally(() => { pendingRequests--; });
       });
     }
 
@@ -532,18 +538,23 @@
       box.append(q, yes, no);
       no.addEventListener('click', () => { editingId = null; showButtons(); });
       yes.addEventListener('click', () => {
-        yes.disabled = true;
+        const row = cell.closest('tr');
+        row.style.display = 'none'; // сразу убираем строку, сервер отвечает в фоне
+        editingId = null;
+        pendingRequests++;
+        const fail = () => {
+          row.style.display = '';
+          showButtons();
+          showError('Не получилось удалить, попробуй ещё раз.');
+        };
         postApi({ action: 'delete', id: idea.id, token: token })
           .then(data => {
-            if (data.ok) {
-              const m = getMine(); delete m[idea.id]; saveMine(m);
-              finish();
-              return;
-            }
-            yes.disabled = false;
-            showError('Не получилось удалить, попробуй ещё раз.');
+            if (!data.ok) { fail(); return; }
+            const m = getMine(); delete m[idea.id]; saveMine(m);
+            row.remove();
           })
-          .catch(() => { yes.disabled = false; showError('Не получилось удалить, попробуй ещё раз.'); });
+          .catch(fail)
+          .finally(() => { pendingRequests--; });
       });
     }
 
@@ -558,6 +569,9 @@
     fetch(`${API_URL}?_=${Date.now()}`, { cache: 'no-store' })
       .then(r => r.json())
       .then(data => {
+        // пока шёл запрос, читатель мог начать правку или нажать кнопку – тогда этот
+        // (уже устаревший) ответ не применяем, иначе он сбросит режим правки
+        if (pendingRequests > 0 || editingId) return;
         if (data.ok) {
           renderIdeas(data.ideas);
         } else {
@@ -565,6 +579,7 @@
         }
       })
       .catch(() => {
+        if (pendingRequests > 0 || editingId) return;
         document.getElementById('idea-list').innerHTML = '<p class="empty">Не удалось загрузить идеи.</p>';
       });
   }
