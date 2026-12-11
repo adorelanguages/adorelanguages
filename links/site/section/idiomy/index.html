@@ -64,14 +64,23 @@
     display: inline-block;
   }
 
-  .lang-page-current {
-    margin: 0 0 10px;
-    font-size: 0.95em;
-  }
-  .lang-page-current a {
+  .more-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: max-content;
+    margin: 18px auto 0;
     color: rgb(45, 44, 91);
     font-weight: bold;
+    font-size: 1.05em;
+    text-decoration: none;
   }
+  .more-link .more-arrow {
+    font-size: 1.6em;
+    line-height: 1;
+    margin-top: 2px;
+  }
+  .more-link:hover { opacity: 0.75; }
 
   .lang-search {
     width: 100%;
@@ -251,8 +260,6 @@
     <a href="/links/site/all/">Все посты</a>
   </div>
 
-  <p class="lang-page-current" id="lang-page-current" style="display:none;"></p>
-
   <div class="reel-wrap">
     <div class="reel-arrow up"></div>
     <div class="reel-arrow down"></div>
@@ -262,6 +269,7 @@
   <input type="text" class="lang-search" id="lang-search" placeholder="Найти язык...">
 
   <div class="grid" id="post-grid"><a class="card" data-bg="lilac" data-langs="английский" href="/site/pryamikom/"><img src="/images/posts/pryamikom.png" alt="Прямиком" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="итальянский|норвежский|польский|турецкий" href="/site/dvuhnezaitsev/"><img src="/images/posts/dvuhnezaitsev.png" alt="Двух не зайцев" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский" href="/site/divannayakartoshka/"><img src="/images/posts/divannayakartoshka.png" alt="Диванная картошка" loading="lazy"></a><a class="card" data-bg="pink" data-langs="французский" href="/site/kakashektebe/"><img src="/images/posts/kakashektebe.png" alt="Какашек тебе!" loading="lazy"></a><a class="card" data-bg="pink" data-langs="итальянский" href="/site/udachi/"><img src="/images/posts/udachi.png" alt="Удачи?!" loading="lazy"></a><a class="card" data-bg="pink" data-langs="испанский" href="/site/zabiratvolosy/"><img src="/images/posts/zabiratvolosy.png" alt="Забирать волосы" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/oskorblyonnayakolbasa/"><img src="/images/posts/oskorblyonnayakolbasa.png" alt="Оскорблённая ливерная колбаса" loading="lazy"></a><a class="card" data-bg="blue" data-langs="английский" href="/site/bazovyymyach/"><img src="/images/posts/bazovyymyach.png" alt="Базовый мяч" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/kabelnyysalat/"><img src="/images/posts/kabelnyysalat.png" alt="Кабельный салат" loading="lazy"></a><a class="card" data-bg="green" data-langs="немецкий" href="/site/tsvetnayasobaka/"><img src="/images/posts/tsvetnayasobaka.png" alt="Цветная собака" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/morgenmuffel/"><img src="/images/posts/morgenmuffel.png" alt="Моргенмуффель" loading="lazy"></a><a class="card" data-bg="pink" data-langs="турецкий" href="/site/tseluyu/"><img src="/images/posts/tseluyu.png" alt="Целую" loading="lazy"></a><a class="card" data-bg="pink" data-langs="финский" href="/site/mozgivgarderob/"><img src="/images/posts/mozgivgarderob.png" alt="Мозги в гардероб" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/uvasestkozyol/"><img src="/images/posts/uvasestkozyol.png" alt="У вас есть козёл?" loading="lazy"></a><a class="card" data-bg="pink" data-langs="китайский" href="/site/yaytsoibanan/"><img src="/images/posts/yaytsoibanan.png" alt="Яйцо и банан" loading="lazy"></a><a class="card" data-bg="pink" data-langs="персидский|фарси" href="/site/lyuboviorgany/"><img src="/images/posts/lyuboviorgany.png" alt="Любовь и органы" loading="lazy"></a><a class="card" data-bg="green" data-langs="осетинский" href="/site/sedmayavodanakisele/"><img src="/images/posts/sedmayavodanakisele.png" alt="Седьмая вода на киселе" loading="lazy"></a><a class="card" data-bg="blue" data-langs="осетинский" href="/site/vrovensolntsu/"><img src="/images/posts/vrovensolntsu.png" alt="Вровень солнцу" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="удмуртский" href="/site/udmurtprivet/"><img src="/images/posts/udmurtprivet.png" alt="Удмурт-привет" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/svinosobaka/"><img src="/images/posts/svinosobaka.png" alt="Свинособака" loading="lazy"></a><a class="card" data-bg="pink" data-langs="французский" href="/site/upastvyabloki/"><img src="/images/posts/upastvyabloki.png" alt="Упасть в яблоки" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский|немецкий" href="/site/ushnoycherv/"><img src="/images/posts/ushnoycherv.png" alt="Ушной червь" loading="lazy"></a><a class="card" data-bg="pink" data-langs="армянский" href="/site/sobakahozyainaneuznaet/"><img src="/images/posts/sobakahozyainaneuznaet.png" alt="Собака хозяина не узнает" loading="lazy"></a><a class="card" data-bg="green" data-langs="русский" href="/site/dvabelmesa/"><img src="/images/posts/dvabelmesa.png" alt="Два бельмеса?" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="турецкий" href="/site/nibelmesa/"><img src="/images/posts/nibelmesa.png" alt="Ни бельмеса" loading="lazy"></a><a class="card" data-bg="green" data-langs="английский|итальянский|финский|греческий|исландский" href="/site/tyomnyyles/"><img src="/images/posts/tyomnyyles.png" alt="Тёмный лес" loading="lazy"></a><a class="card" data-bg="pink" data-langs="литовский" href="/site/kgnomikam/"><img src="/images/posts/kgnomikam.png" alt="К гномикам" loading="lazy"></a><a class="card" data-bg="pink" data-langs="испанский" href="/site/pokoyotit/"><img src="/images/posts/pokoyotit.png" alt="Покойотить?" loading="lazy"></a><a class="card" data-bg="pink" data-langs="казахский" href="/site/ktoslizal/"><img src="/images/posts/ktoslizal.png" alt="Кто слизал?" loading="lazy"></a><a class="card" data-bg="blue" data-langs="французский|русский" href="/site/nenashibarany/"><img src="/images/posts/nenashibarany.png" alt="Не наши бараны" loading="lazy"></a><a class="card" data-bg="pink" data-langs="итальянский" href="/site/pitsazanuda/"><img src="/images/posts/pitsazanuda.png" alt="Пицца – зануда" loading="lazy"></a><a class="card" data-bg="blue" data-langs="итальянский" href="/site/nikapustysebe/"><img src="/images/posts/nikapustysebe.png" alt="Ни капусты себе!" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский" href="/site/zooanatomiya/"><img src="/images/posts/zooanatomiya.png" alt="Зооанатомия" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский" href="/site/shkurakoshki/"><img src="/images/posts/shkurakoshki.png" alt="Шкура кошки" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="удмуртский" href="/site/udmurtyimoroz/"><img src="/images/posts/udmurtyimoroz.png" alt="Удмурты и мороз" loading="lazy"></a><a class="card" data-bg="green" data-langs="испанский|итальянский|немецкий|польский|французский" href="/site/datnedat/"><img src="/images/posts/datnedat.png" alt="Дать – не дать" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="английский" href="/site/shestisem/"><img src="/images/posts/shestisem.png" alt="Шесть и семь" loading="lazy"></a><a class="card" data-bg="pink" data-langs="французский" href="/site/podlozhitkrolika/"><img src="/images/posts/podlozhitkrolika.png" alt="Подложить кролика" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="английский|немецкий" href="/site/nemoepite/"><img src="/images/posts/nemoepite.png" alt="Не моё питьё" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/taktikasalyami/"><img src="/images/posts/taktikasalyami.png" alt="Тактика салями" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="финский|казахский|нидерландский|чешский|румынский|голландский" href="/site/metamorfozy/"><img src="/images/posts/metamorfozy.png" alt="Метаморфозы" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский|итальянский" href="/site/dorogovato/"><img src="/images/posts/dorogovato.png" alt="Дороговато" loading="lazy"></a><a class="card" data-bg="green" data-langs="осетинский|французский|адыгский|черкесский" href="/site/tsenaibol/"><img src="/images/posts/tsenaibol.png" alt="Цена и боль" loading="lazy"></a><a class="card" data-bg="green" data-langs="английский|немецкий|осетинский|польский|ногайский|венгерский" href="/site/vdvuhshagah/"><img src="/images/posts/vdvuhshagah.png" alt="В двух шагах" loading="lazy"></a><a class="card" data-bg="pink" data-langs="французский|арабский" href="/site/kaksobaka/"><img src="/images/posts/kaksobaka.png" alt="Как собака" loading="lazy"></a><a class="card" data-bg="pink" data-langs="испанский" href="/site/zhechresnicy/"><img src="/images/posts/zhechresnicy.png" alt="Жечь ресницы" loading="lazy"></a><a class="card" data-bg="pink" data-langs="итальянский" href="/site/vozdastsya/"><img src="/images/posts/vozdastsya.png" alt="Воздастся" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский|немецкий" href="/site/nipuhanipera/"><img src="/images/posts/nipuhanipera.png" alt="Ни пуха, ни пера?" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий|французский" href="/site/prygatspetuhanaosla/"><img src="/images/posts/prygatspetuhanaosla.png" alt="Прыгать с петуха на осла" loading="lazy"></a><a class="card" data-bg="pink" data-langs="каталанский" href="/site/pisatmimotsvetochnogogorshka/"><img src="/images/posts/pisatmimotsvetochnogogorshka.png" alt="Писать мимо цветочного горшка" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/zitspinkler/"><img src="/images/posts/zitspinkler.png" alt="Зицпинклер" loading="lazy"></a><a class="card" data-bg="pink" data-langs="турецкий" href="/site/utyuzhitgolovu/"><img src="/images/posts/utyuzhitgolovu.png" alt="Утюжить голову" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский" href="/site/tolstayaledi/"><img src="/images/posts/tolstayaledi.png" alt="Толстая леди" loading="lazy"></a><a class="card" data-bg="pink" data-langs="испанский" href="/site/kolbasopovodok/"><img src="/images/posts/kolbasopovodok.png" alt="Колбасоповодок" loading="lazy"></a><a class="card" data-bg="pink" data-langs="испанский|чешский" href="/site/schitatvoron/"><img src="/images/posts/schitatvoron.png" alt="Считать ворон" loading="lazy"></a><a class="card" data-bg="blue" data-langs="английский|болгарский|финский|французский" href="/site/babieleto/"><img src="/images/posts/babieleto.png" alt="Бабье лето" loading="lazy"></a><a class="card" data-bg="blue" data-langs="белорусский|немецкий|польский|украинский" href="/site/letobabok/"><img src="/images/posts/letobabok.png" alt="Лето бабок" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/mneetokolbasa/"><img src="/images/posts/mneetokolbasa.png" alt="Мне это колбаса" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="немецкий" href="/site/zhabykmysham/"><img src="/images/posts/zhabykmysham.png" alt="Жабы к мышам" loading="lazy"></a><a class="card" data-bg="pink" data-langs="болгарский|итальянский|греческий" href="/site/zadkadychnye/"><img src="/images/posts/zadkadychnye.png" alt="За(д)кадычные" loading="lazy"></a><a class="card" data-bg="pink" data-langs="итальянский" href="/site/vnoge/"><img src="/images/posts/vnoge.png" alt="В ноге" loading="lazy"></a><a class="card" data-bg="pink" data-langs="итальянский|немецкий" href="/site/svinyutebe/"><img src="/images/posts/svinyutebe.png" alt="Свинью тебе!" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/spuskatshtany/"><img src="/images/posts/spuskatshtany.png" alt="Спускать штаны" loading="lazy"></a><a class="card" data-bg="green" data-langs="каракалпакский" href="/site/sobralsyaiushyol/"><img src="/images/posts/sobralsyaiushyol.png" alt="Собрался и ушёл" loading="lazy"></a><a class="card" data-bg="green" data-langs="английский|венгерский" href="/site/potselodrug/"><img src="/images/posts/potselodrug.png" alt="Поцелодруг" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский" href="/site/kengurinyisud/"><img src="/images/posts/kengurinyisud.png" alt="Кенгуриный суд" loading="lazy"></a><a class="card" data-bg="green" data-langs="немецкий|греческий" href="/site/vtulussovoi/"><img src="/images/posts/vtulussovoi.png" alt="В Тулу – с совой" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский" href="/site/mahatkoshkoi/"><img src="/images/posts/mahatkoshkoi.png" alt="Махать кошкой" loading="lazy"></a><a class="card" data-bg="pink" data-langs="французский" href="/site/yazykvkarmane/"><img src="/images/posts/yazykvkarmane.png" alt="Язык в кармане" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="английский" href="/site/50ottenkov/"><img src="/images/posts/50ottenkov.png" alt="50 оттенков" loading="lazy"></a><a class="card" data-bg="green" data-langs="английский" href="/site/rytdokitaya/"><img src="/images/posts/rytdokitaya.png" alt="Рыть до Китая" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="английский|арабский" href="/site/perebor/"><img src="/images/posts/perebor.png" alt="Перебор" loading="lazy"></a><a class="card" data-bg="green" data-langs="английский" href="/site/kriket/"><img src="/images/posts/kriket.png" alt="Крикет" loading="lazy"></a><a class="card" data-bg="green" data-langs="арабский" href="/site/spokoinoinochi/"><img src="/images/posts/spokoinoinochi.png" alt="Спокойной ночи" loading="lazy"></a><a class="card" data-bg="blue" data-langs="армянский" href="/site/zaberubol/"><img src="/images/posts/zaberubol.png" alt="Заберу боль" loading="lazy"></a><a class="card" data-bg="pink" data-langs="английский|немецкий" href="/site/kakubityi/"><img src="/images/posts/kakubityi.png" alt="Как убитый" loading="lazy"></a><a class="card" data-bg="blue" data-langs="норвежский" href="/site/poslevirkoly/"><img src="/images/posts/poslevirkoly.png" alt="После Вирколы" loading="lazy"></a><a class="card" data-bg="pink" data-langs="литовский" href="/site/gribovnichat/"><img src="/images/posts/gribovnichat.png" alt="Грибовничать" loading="lazy"></a><a class="card" data-bg="pink" data-langs="японский" href="/site/toporimolotok/"><img src="/images/posts/toporimolotok.png" alt="Топор и молоток" loading="lazy"></a><a class="card" data-bg="lilac" data-langs="английский|польский|армянский|венгерский|арабский|шведский" href="/site/muhiislony/"><img src="/images/posts/muhiislony.png" alt="Мухи и слоны" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий|шведский" href="/site/mugroza/"><img src="/images/posts/mugroza.png" alt="Мугроза" loading="lazy"></a><a class="card" data-bg="pink" data-langs="немецкий" href="/site/pernatye/"><img src="/images/posts/pernatye.png" alt="Пернатые" loading="lazy"></a><a class="card" data-bg="green" data-langs="английский|испанский" href="/site/pritormozi/"><img src="/images/posts/pritormozi.png" alt="Притормози" loading="lazy"></a><a class="card" data-bg="pink" data-langs="китайский" href="/site/beremennyeushi/"><img src="/images/posts/beremennyeushi.png" alt="Беременные уши" loading="lazy"></a><a class="card" data-bg="blue" data-langs="итальянский" href="/site/nelegaly/"><img src="/images/posts/nelegaly.png" alt="Нелегалы" loading="lazy"></a><a class="card" data-bg="blue" data-langs="английский|испанский|немецкий|французский|венгерский|португальский" href="/site/poangliiskili/"><img src="/images/posts/poangliiskili.png" alt="По-английски ли?" loading="lazy"></a><a class="card" data-bg="green" data-langs="итальянский|немецкий|польский|французский|венгерский|сербский" href="/site/dityabezglaza/"><img src="/images/posts/dityabezglaza.png" alt="Дитя без глаза" loading="lazy"></a><a class="card" data-bg="blue" data-langs="норвежский" href="/site/zheleznyizanaves/"><img src="/images/posts/zheleznyizanaves.png" alt="Железный занавес" loading="lazy"></a></div>
+  <a class="more-link" id="more-link" href="#" style="display:none;"><span>Ещё</span><span class="more-arrow" aria-hidden="true">↓</span></a>
   <p class="empty" id="empty-msg" style="display:none;">Пока нет постов, соответствующих этому запросу.</p>
 
 </div>
@@ -279,6 +287,21 @@
   }
   toTopBtn.addEventListener('click', scrollToTop);
   toTopBtn.addEventListener('touchend', scrollToTop);
+</script>
+
+<!-- Отдельные языковые страницы идиом. Правится ВРУЧНУЮ: когда у языка 5+ постов и
+     для него сделана страница, сюда добавляется одна строка. Этот список читают
+     scripts/generate_filtered_grids.py, scripts/check_idiom_page_links.py и генератор
+     постов (формат строки менять нельзя). На самой странице он нужен для ссылки «Ещё»
+     под четырьмя карточками (решение Вадима 11.12.2026; прежняя подпись
+     «→ Страница … идиом» над барабаном убрана). -->
+<script>
+  window.IDIOM_LANG_PAGES = {
+    'английский': { url: '/links/site/section/idiomy/angliyskiy/' },
+    'немецкий': { url: '/links/site/section/idiomy/nemeckiy/' },
+    'итальянский': { url: '/links/site/section/idiomy/italyanskiy/' },
+    'французский': { url: '/links/site/section/idiomy/francuzskiy/' }
+  };
 </script>
 
 <script>
@@ -328,17 +351,55 @@
   });
   const LANG_NAMES = Object.keys(LANG_TO_CARDS).sort((a, b) => a.localeCompare(b, 'ru'));
 
+  const MORE_LIMIT = 4;
+  const moreLink = document.getElementById('more-link');
+
+  function shuffledCopy(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function idiomCardsToShow(lang, cards) {
+    const page = lang && (window.IDIOM_LANG_PAGES || {})[lang];
+    if (!page || cards.length <= MORE_LIMIT) {
+      if (moreLink) moreLink.style.display = 'none';
+      return colorRespectingShuffle(cards);
+    }
+    const buckets = { pink: [], lilac: [], blue: [], green: [] };
+    shuffledCopy(cards).forEach(c => buckets[c.dataset.bg].push(c));
+    const picked = [];
+    COLOR_ORDER.forEach(color => {
+      if (picked.length < MORE_LIMIT && buckets[color].length) picked.push(buckets[color].shift());
+    });
+    const rest = shuffledCopy([].concat(...COLOR_ORDER.map(color => buckets[color])));
+    while (picked.length < MORE_LIMIT && rest.length) {
+      const prev = picked[picked.length - 1].dataset.bg;
+      let i = rest.findIndex(c => c.dataset.bg !== prev);
+      if (i < 0) i = 0;
+      picked.push(rest.splice(i, 1)[0]);
+    }
+    if (moreLink) {
+      moreLink.href = page.url;
+      moreLink.style.display = '';
+    }
+    return picked;
+  }
+
   function renderGrid(lang, cardsOverride) {
     const cards = cardsOverride !== undefined
       ? cardsOverride
-      : ((lang && LANG_TO_CARDS[lang]) ? LANG_TO_CARDS[lang] : ALL_CARDS);
+      : ((lang && LANG_TO_CARDS[lang]) ? LANG_TO_CARDS[lang] : []);
 
     document.getElementById('title').textContent =
       lang ? `Идиомы: ${lang}` : `Идиомы`;
 
-    emptyMsg.style.display = cards.length === 0 ? 'block' : 'none';
+    emptyMsg.style.display = (lang || cardsOverride !== undefined) && cards.length === 0 ? 'block' : 'none';
 
-    const ordered = colorRespectingShuffle(cards);
+    const ordered = idiomCardsToShow(lang, cards);
     const shown = new Set(ordered);
     ALL_CARDS.forEach(c => { c.style.display = shown.has(c) ? '' : 'none'; });
     ordered.forEach(c => grid.appendChild(c));
@@ -626,40 +687,6 @@
   releaseSuppressionAfter(300);
 </script>
 
-<!-- Ссылки на отдельные языковые страницы (см.
-     claude/adorelanguages-idiomy-yazykovye-stranicy.md, решения от
-     27–28.11.2026). Намеренно вынесено в свой <script> и не трогает
-     #post-grid: scripts/generate_filtered_grids.py при регенерации
-     перезаписывает только <div class="grid" id="post-grid"> и script,
-     начинающийся с "const COLOR_ORDER", поэтому этот блок переживёт
-     любой будущий автогенерируемый пуш. Когда появится страница для
-     следующего языка (ожидается немецкий), сюда достаточно добавить ещё
-     одну запись в LANG_PAGES. -->
-<script>
-(function () {
-  var LANG_PAGES = {
-    'английский': { url: '/links/site/section/idiomy/angliyskiy/', label: 'английских идиом' },
-    'немецкий': { url: '/links/site/section/idiomy/nemeckiy/', label: 'немецких идиом' },
-    'итальянский': { url: '/links/site/section/idiomy/italyanskiy/', label: 'итальянских идиом' }
-  };
-  var titleEl = document.getElementById('title');
-  var linkEl = document.getElementById('lang-page-current');
-  if (!titleEl || !linkEl) return;
-  function sync() {
-    var m = titleEl.textContent.match(/^Идиомы: (.+)$/);
-    var lang = m ? m[1] : null;
-    var page = lang && LANG_PAGES[lang];
-    if (page) {
-      linkEl.innerHTML = '→ <a href="' + page.url + '">Страница ' + page.label + '</a>';
-      linkEl.style.display = '';
-    } else {
-      linkEl.style.display = 'none';
-    }
-  }
-  new MutationObserver(sync).observe(titleEl, { childList: true, characterData: true, subtree: true });
-  sync();
-})();
-</script>
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c5e23ae9ee4d4676a54181e8052d5ca0"}'></script><!-- End Cloudflare Web Analytics -->
 <!-- GoatCounter Web Analytics --><script data-goatcounter="https://adorelanguages.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><!-- End GoatCounter Web Analytics -->

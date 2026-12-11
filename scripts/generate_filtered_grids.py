@@ -69,17 +69,17 @@ SHUFFLE_JS = """<script>
 
 # --- idiomy / yazyki / strany: reel + search widget ------------------------
 
-REEL_SCRIPT_BODY = """
+REEL_SCRIPT_BODY = """{extra_js}
   function renderGrid(lang, cardsOverride) {{
     const cards = cardsOverride !== undefined
       ? cardsOverride
-      : ((lang && LANG_TO_CARDS[lang]) ? LANG_TO_CARDS[lang] : ALL_CARDS);
+      : ((lang && LANG_TO_CARDS[lang]) ? LANG_TO_CARDS[lang] : {no_lang_cards});
 
 {title_update}
 
-    emptyMsg.style.display = cards.length === 0 ? 'block' : 'none';
+    emptyMsg.style.display = {empty_cond} ? 'block' : 'none';
 
-    const ordered = colorRespectingShuffle(cards);
+    const ordered = {order_expr};
     const shown = new Set(ordered);
     ALL_CARDS.forEach(c => {{ c.style.display = shown.has(c) ? '' : 'none'; }});
     ordered.forEach(c => grid.appendChild(c));
@@ -368,6 +368,54 @@ REEL_SCRIPT_BODY = """
 TITLE_UPDATE_IDIOMY = """    document.getElementById('title').textContent =
       lang ? `Идиомы: ${lang}` : `Идиомы`;"""
 
+# Страница «Идиомы» (решение Вадима 11.12.2026):
+# – без выбранного языка карточек нет вообще (и нет сообщения «Пока нет постов…»);
+# – если у языка есть своя страница (window.IDIOM_LANG_PAGES, задаётся вручную в
+#   links/site/section/idiomy/index.html) и постов больше 4 – показываем 4 случайных
+#   (по одному каждого цвета в порядке COLOR_ORDER; недостающие места добираем так,
+#   чтобы одинаковые цвета не стояли рядом, если это возможно) и ссылку «Ещё»
+#   (#more-link) на языковую страницу;
+# – иначе – все посты языка, как раньше.
+IDIOMY_EXTRA_JS = """
+  const MORE_LIMIT = 4;
+  const moreLink = document.getElementById('more-link');
+
+  function shuffledCopy(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function idiomCardsToShow(lang, cards) {
+    const page = lang && (window.IDIOM_LANG_PAGES || {})[lang];
+    if (!page || cards.length <= MORE_LIMIT) {
+      if (moreLink) moreLink.style.display = 'none';
+      return colorRespectingShuffle(cards);
+    }
+    const buckets = { pink: [], lilac: [], blue: [], green: [] };
+    shuffledCopy(cards).forEach(c => buckets[c.dataset.bg].push(c));
+    const picked = [];
+    COLOR_ORDER.forEach(color => {
+      if (picked.length < MORE_LIMIT && buckets[color].length) picked.push(buckets[color].shift());
+    });
+    const rest = shuffledCopy([].concat(...COLOR_ORDER.map(color => buckets[color])));
+    while (picked.length < MORE_LIMIT && rest.length) {
+      const prev = picked[picked.length - 1].dataset.bg;
+      let i = rest.findIndex(c => c.dataset.bg !== prev);
+      if (i < 0) i = 0;
+      picked.push(rest.splice(i, 1)[0]);
+    }
+    if (moreLink) {
+      moreLink.href = page.url;
+      moreLink.style.display = '';
+    }
+    return picked;
+  }
+"""
+
 TITLE_UPDATE_YAZYKI = """    const titleEl = document.getElementById('title');
     if (lang) {
       titleEl.innerHTML = `Языки: <span class="lang-name">${lang}</span>`;
@@ -498,14 +546,19 @@ def main():
 
         if key == "idiomy":
             new_script = SHUFFLE_JS + REEL_SCRIPT_BODY.format(
+                extra_js=IDIOMY_EXTRA_JS, no_lang_cards='[]',
+                empty_cond='(lang || cardsOverride !== undefined) && cards.length === 0',
+                order_expr='idiomCardsToShow(lang, cards)',
                 title_update=TITLE_UPDATE_IDIOMY, display_name_fn=DISPLAY_NAME_FIRST_WORD
             )
         elif key == "yazyki":
             new_script = SHUFFLE_JS + REEL_SCRIPT_BODY.format(
+                extra_js='', no_lang_cards='ALL_CARDS', empty_cond='cards.length === 0', order_expr='colorRespectingShuffle(cards)',
                 title_update=TITLE_UPDATE_YAZYKI, display_name_fn=DISPLAY_NAME_FIRST_WORD
             )
         elif key == "strany":
             new_script = SHUFFLE_JS + REEL_SCRIPT_BODY.format(
+                extra_js='', no_lang_cards='ALL_CARDS', empty_cond='cards.length === 0', order_expr='colorRespectingShuffle(cards)',
                 title_update=TITLE_UPDATE_STRANY, display_name_fn=DISPLAY_NAME_EVERY_WORD
             )
         else:
