@@ -216,6 +216,34 @@
     font-weight: bold;
   }
 
+  .own-actions {
+    margin-top: 4px;
+    font-size: 0.85em;
+  }
+  .own-actions button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-right: 14px;
+    font: inherit;
+    color: rgb(45, 44, 91);
+    opacity: 0.65;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .own-actions button:hover { opacity: 1; }
+  .own-actions .own-note { opacity: 0.6; margin-right: 14px; }
+  .own-actions .own-err { color: #b33; }
+  .edit-area {
+    width: 100%;
+    min-height: 60px;
+    font: inherit;
+    padding: 6px 8px;
+    border: 1px solid rgb(45, 44, 91);
+    border-radius: 8px;
+    box-sizing: border-box;
+  }
+
   .empty, .loading {
     font-size: 0.95em;
     opacity: 0.7;
@@ -273,7 +301,7 @@
     <a class="home-button" href="https://adorelanguages.com" aria-label="На главную страницу"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M3 11.5L12 4l9 7.5" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10v9a1 1 0 0 0 1 1H10a.5.5 0 0 0 .5-.5V15a1.5 1.5 0 0 1 3 0v4.5a.5.5 0 0 0 .5.5h3.5a1 1 0 0 0 1-1v-9" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 
-  <p class="lead">Предложи идею для нового поста – а пока идея на модерации, проголосуй за идеи других читателей ниже.</p>
+  <p class="lead">Предлагай идеи для новых постов и голосуй за идеи других читателей ниже.</p>
 
   <div class="submit-box">
     <h2>Предложить идею</h2>
@@ -314,6 +342,30 @@
 
   const API_URL = 'https://script.google.com/macros/s/AKfycbwo0yIv4Fa69mDJJKjdn3w-cUJsvP-XCCJnSAeydgvMBuFhVRxS2qo8fmUk3n3hqBNHjA/exec';
   const VOTED_KEY = 'adore_voted_ideas';
+  // Свои идеи: { id: ключ }. Ключ выдаёт сервер при отправке; без него править и удалять нельзя.
+  const MINE_KEY = 'adore_my_ideas';
+  let editingId = null; // пока читатель правит или удаляет свою идею, таблицу не перерисовываем
+
+  function getMine() {
+    try {
+      const m = JSON.parse(localStorage.getItem(MINE_KEY) || '{}');
+      return (m && typeof m === 'object') ? m : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveMine(m) {
+    try { localStorage.setItem(MINE_KEY, JSON.stringify(m)); } catch (e) {}
+  }
+
+  function postApi(payload) {
+    return fetch(API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    }).then(r => r.json());
+  }
 
   function getVoted() {
     try {
@@ -339,11 +391,17 @@
     list.innerHTML = '';
 
     if (!ideas.length) {
-      list.innerHTML = '<p class="empty">Пока нет одобренных идей – стань первым, кто предложит свою!</p>';
+      list.innerHTML = '<p class="empty">Пока нет идей – стань первым, кто предложит свою!</p>';
       return;
     }
 
     const voted = getVoted();
+    const mine = getMine();
+    // забываем ключи идей, которых больше нет (удалены автором или Вадимом)
+    const ids = new Set(ideas.map(i => i.id));
+    let mineChanged = false;
+    Object.keys(mine).forEach(id => { if (!ids.has(id)) { delete mine[id]; mineChanged = true; } });
+    if (mineChanged) saveMine(mine);
 
     const table = document.createElement('table');
     table.className = 'idea-table';
@@ -364,7 +422,9 @@
           <span class="vote-trigger ${alreadyVoted ? 'disabled' : ''}"><span class="vote-icon">👍</span> <span class="vote-count">${idea.votes}</span></span>
         </td>
       `;
-      row.querySelector('.idea-text').textContent = idea.text;
+      const textCell = row.querySelector('.idea-text');
+      textCell.textContent = idea.text;
+      if (mine[idea.id]) addOwnActions(textCell, idea, mine[idea.id]);
 
       const trigger = row.querySelector('.vote-trigger');
       if (!alreadyVoted) {
@@ -377,10 +437,124 @@
     list.appendChild(table);
   }
 
+  // Кнопки «Изменить» / «Удалить» под своей идеей. «Изменить» – только пока голосов 0
+  // (иначе можно собрать голоса за одно, а потом подменить текст).
+  function addOwnActions(cell, idea, token) {
+    const box = document.createElement('div');
+    box.className = 'own-actions';
+    cell.appendChild(box);
+
+    function showButtons() {
+      box.innerHTML = '';
+      if (idea.votes === 0) {
+        const edit = document.createElement('button');
+        edit.type = 'button';
+        edit.textContent = 'Изменить';
+        edit.addEventListener('click', startEdit);
+        box.appendChild(edit);
+      } else {
+        const note = document.createElement('span');
+        note.className = 'own-note';
+        note.textContent = 'Твоя идея – за неё уже голосуют, поэтому изменить её нельзя.';
+        box.appendChild(note);
+      }
+      const del = document.createElement('button');
+      del.type = 'button';
+      del.textContent = 'Удалить';
+      del.addEventListener('click', confirmDelete);
+      box.appendChild(del);
+    }
+
+    function showError(msg) {
+      const old = box.querySelector('.own-err');
+      if (old) old.remove();
+      const err = document.createElement('span');
+      err.className = 'own-err';
+      err.textContent = msg;
+      box.appendChild(err);
+    }
+
+    function finish() {
+      editingId = null;
+      loadIdeas();
+    }
+
+    function startEdit() {
+      editingId = idea.id;
+      cell.textContent = '';
+      const area = document.createElement('textarea');
+      area.className = 'edit-area';
+      area.maxLength = 300;
+      area.value = idea.text;
+      cell.appendChild(area);
+      cell.appendChild(box);
+      box.innerHTML = '';
+      const save = document.createElement('button');
+      save.type = 'button';
+      save.textContent = 'Сохранить';
+      const cancel = document.createElement('button');
+      cancel.type = 'button';
+      cancel.textContent = 'Отмена';
+      box.append(save, cancel);
+      area.focus();
+      cancel.addEventListener('click', finish);
+      save.addEventListener('click', () => {
+        const text = area.value.trim();
+        if (!text) { showError('Текст не может быть пустым.'); return; }
+        save.disabled = true;
+        postApi({ action: 'edit', id: idea.id, token: token, text: text })
+          .then(data => {
+            if (data.ok) { finish(); return; }
+            save.disabled = false;
+            showError(data.error === 'duplicate' ? 'Такая идея уже есть в списке.'
+              : data.error === 'has_votes' ? 'За идею уже проголосовали – изменить её нельзя.'
+              : 'Не получилось сохранить, попробуй ещё раз.');
+          })
+          .catch(() => {
+            save.disabled = false;
+            showError('Не получилось сохранить, попробуй ещё раз.');
+          });
+      });
+    }
+
+    function confirmDelete() {
+      editingId = idea.id;
+      box.innerHTML = '';
+      const q = document.createElement('span');
+      q.className = 'own-note';
+      q.textContent = 'Удалить идею?';
+      const yes = document.createElement('button');
+      yes.type = 'button';
+      yes.textContent = 'Да, удалить';
+      const no = document.createElement('button');
+      no.type = 'button';
+      no.textContent = 'Нет';
+      box.append(q, yes, no);
+      no.addEventListener('click', () => { editingId = null; showButtons(); });
+      yes.addEventListener('click', () => {
+        yes.disabled = true;
+        postApi({ action: 'delete', id: idea.id, token: token })
+          .then(data => {
+            if (data.ok) {
+              const m = getMine(); delete m[idea.id]; saveMine(m);
+              finish();
+              return;
+            }
+            yes.disabled = false;
+            showError('Не получилось удалить, попробуй ещё раз.');
+          })
+          .catch(() => { yes.disabled = false; showError('Не получилось удалить, попробуй ещё раз.'); });
+      });
+    }
+
+    showButtons();
+  }
+
   let pendingRequests = 0;
 
   function loadIdeas() {
     if (pendingRequests > 0) return; // не перезатирать оптимистичное обновление во время голосования/отправки
+    if (editingId) return; // читатель как раз правит или удаляет свою идею
     fetch(`${API_URL}?_=${Date.now()}`, { cache: 'no-store' })
       .then(r => r.json())
       .then(data => {
@@ -440,7 +614,7 @@
 
     btn.disabled = true;
     input.value = '';
-    status.textContent = 'Спасибо! Идея отправлена на модерацию.';
+    status.textContent = 'Отправляю…';
     status.className = 'status-msg ok';
 
     pendingRequests++;
@@ -455,10 +629,20 @@
         if (!data.ok) {
           status.textContent = data.error === 'duplicate'
             ? 'Такая идея уже есть в списке!'
-            : 'Что-то пошло не так, попробуй ещё раз.';
+            : data.error === 'busy'
+              ? 'Сейчас слишком много новых идей, попробуй чуть позже.'
+              : 'Что-то пошло не так, попробуй ещё раз.';
           status.className = 'status-msg err';
           input.value = text;
+          return;
         }
+        if (data.id && data.token) {
+          const m = getMine(); m[data.id] = data.token; saveMine(m);
+          status.textContent = 'Спасибо! Идея добавлена в список ниже. Пока за неё никто не проголосовал, её можно изменить.';
+        } else {
+          status.textContent = 'Спасибо! Идея отправлена.';
+        }
+        status.className = 'status-msg ok';
       })
       .catch(() => {
         btn.disabled = false;
@@ -466,7 +650,7 @@
         status.className = 'status-msg err';
         input.value = text;
       })
-      .finally(() => { pendingRequests--; });
+      .finally(() => { pendingRequests--; loadIdeas(); });
   }
 
   loadIdeas();

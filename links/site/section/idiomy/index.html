@@ -79,8 +79,20 @@
     font-size: 1.6em;
     line-height: 1;
     margin-top: 2px;
+    /* стрелка «пружинит» вниз – приглашает нажать (решение Вадима 11.12.2026) */
+    animation: more-bounce 1.8s ease-in-out infinite;
   }
   .more-link:hover { opacity: 0.75; }
+  .more-link:hover .more-arrow { animation-play-state: paused; }
+  @keyframes more-bounce {
+    0%, 55%, 100% { transform: translateY(0); }
+    20% { transform: translateY(7px); }
+    35% { transform: translateY(1px); }
+    45% { transform: translateY(4px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .more-link .more-arrow { animation: none; }
+  }
 
   .lang-search {
     width: 100%;
