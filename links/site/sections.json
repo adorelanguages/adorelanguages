@@ -188,7 +188,8 @@
       "svoiilichuzhoi",
       "mechik",
       "inostranki",
-      "nyugimnasiya"
+      "nyugimnasiya",
+      "rukogreiki"
     ]
   },
   "yazyki": {
@@ -649,7 +650,8 @@
         "zhalyuzi",
         "omonimy",
         "svoiilichuzhoi",
-        "inostranki"
+        "inostranki",
+        "rukogreiki"
       ],
       "сербский": [
         "srpskopismo",
@@ -1106,7 +1108,11 @@
       "silushkabogatyrskaya",
       "nasheekrestik",
       "omonimy",
-      "velikostrany"
+      "velikostrany",
+      "drugnebrositvbide",
+      "huligany",
+      "korally",
+      "vodopad"
     ]
   },
   "zagadki": {
