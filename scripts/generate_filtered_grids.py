@@ -370,11 +370,12 @@ TITLE_UPDATE_IDIOMY = """    document.getElementById('title').textContent =
 
 # Страница «Идиомы» (решение Вадима 11.12.2026):
 # – без выбранного языка карточек нет вообще (и нет сообщения «Пока нет постов…»);
-# – если у языка есть своя страница (window.IDIOM_LANG_PAGES, задаётся вручную в
-#   links/site/section/idiomy/index.html) и постов больше 4 – показываем 4 случайных
+# – если у языка есть своя страница (window.SECTION_LANG_PAGES, задаётся вручную в
+#   links/site/section/idiomy/index.html или yazyki/index.html) и постов больше 4 – показываем 4 случайных
 #   (по одному каждого цвета в порядке COLOR_ORDER; недостающие места добираем так,
 #   чтобы одинаковые цвета не стояли рядом, если это возможно) и ссылку «Ещё»
-#   (#more-link) на языковую страницу;
+#   (#more-link, треугольник «смотреть все») на языковую страницу;
+# С 14.12.2026 та же логика и на странице «Языки» (решение Вадима: логика должна быть одинаковой).
 # – иначе – все посты языка, как раньше.
 IDIOMY_EXTRA_JS = """
   const MORE_LIMIT = 4;
@@ -390,7 +391,7 @@ IDIOMY_EXTRA_JS = """
   }
 
   function idiomCardsToShow(lang, cards) {
-    const page = lang && (window.IDIOM_LANG_PAGES || {})[lang];
+    const page = lang && (window.SECTION_LANG_PAGES || {})[lang];
     if (!page || cards.length <= MORE_LIMIT) {
       if (moreLink) moreLink.style.display = 'none';
       return colorRespectingShuffle(cards);
@@ -497,7 +498,8 @@ def apply_to_file(path, posts_with_langs, new_script):
 # Какие страницы есть и для какого языка – берётся из объекта LANG_PAGES в
 # links/site/section/idiomy/index.html (единственный источник истины, его правят вручную при
 # создании новой языковой страницы). Меняется только <div class="grid" id="post-grid">.
-LANG_PAGES_RE = re.compile(r"'([^']+)':\s*\{\s*url:\s*'(/links/site/section/idiomy/[^']+/)'")
+LANG_PAGES_RE = re.compile(r"'([^']+)':\s*\{\s*url:\s*'(/links/site/section/(?:idiomy|yazyki)/[^']+/)'")
+LANG_PAGE_SECTIONS = ("idiomy", "yazyki")  # разделы, у которых бывают отдельные языковые страницы
 
 
 def lang_page_card(post):
@@ -512,8 +514,15 @@ def lang_page_card(post):
 
 def update_idiom_language_pages(posts, sections):
     changed = []
-    index_text = (ROOT / "links/site/section/idiomy/index.html").read_text(encoding="utf-8")
-    languages = sections["idiomy"]["languages"]
+    for key in LANG_PAGE_SECTIONS:
+        changed += _update_language_pages(posts, sections, key)
+    return changed
+
+
+def _update_language_pages(posts, sections, key):
+    changed = []
+    index_text = (ROOT / f"links/site/section/{key}/index.html").read_text(encoding="utf-8")
+    languages = sections[key]["languages"]
     for lang, url in LANG_PAGES_RE.findall(index_text):
         path = ROOT / url.lstrip("/") / "index.html"
         if not path.exists():
@@ -553,7 +562,9 @@ def main():
             )
         elif key == "yazyki":
             new_script = SHUFFLE_JS + REEL_SCRIPT_BODY.format(
-                extra_js='', no_lang_cards='ALL_CARDS', empty_cond='cards.length === 0', order_expr='colorRespectingShuffle(cards)',
+                extra_js=IDIOMY_EXTRA_JS, no_lang_cards='[]',
+                empty_cond='(lang || cardsOverride !== undefined) && cards.length === 0',
+                order_expr='idiomCardsToShow(lang, cards)',
                 title_update=TITLE_UPDATE_YAZYKI, display_name_fn=DISPLAY_NAME_FIRST_WORD
             )
         elif key == "strany":
