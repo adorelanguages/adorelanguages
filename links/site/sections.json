@@ -190,7 +190,8 @@
       "mechik",
       "inostranki",
       "nyugimnasiya",
-      "rukogreiki"
+      "rukogreiki",
+      "lazer"
     ]
   },
   "yazyki": {
@@ -289,7 +290,8 @@
         "larukav",
         "zakovyristayas",
         "obrativnimanie",
-        "sharp"
+        "sharp",
+        "lazer"
       ],
       "арабский": [
         "pustynyasahara",
@@ -787,7 +789,9 @@
         "poangliiskili",
         "larukav",
         "yankaizarki",
-        "dityabezglaza"
+        "dityabezglaza",
+        "fartukkorove",
+        "unikum"
       ],
       "хорватский": [
         "listopad",
@@ -1290,7 +1294,8 @@
         "babieleto",
         "yazykvkarmane",
         "poangliiskili",
-        "dityabezglaza"
+        "dityabezglaza",
+        "fartukkorove"
       ],
       "армянский": [
         "sobakahozyainaneuznaet",
@@ -1499,7 +1504,8 @@
       "mugroza",
       "kivirdak",
       "koko",
-      "aguti"
+      "aguti",
+      "fartukkorove"
     ]
   },
   "sport": {
