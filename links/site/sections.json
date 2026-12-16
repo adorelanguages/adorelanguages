@@ -294,7 +294,8 @@
         "obrativnimanie",
         "sharp",
         "lazer",
-        "etokakavtobusy"
+        "etokakavtobusy",
+        "dyorgatzanogu"
       ],
       "арабский": [
         "pustynyasahara",
@@ -311,7 +312,8 @@
         "perebor",
         "spokoinoinochi",
         "muhiislony",
-        "studenty"
+        "studenty",
+        "papyata"
       ],
       "белорусский": [
         "letobabok",
@@ -1054,7 +1056,9 @@
       "beremennyeushi",
       "etokakavtobusy",
       "golovupeplom",
-      "sovaivorobei"
+      "sovaivorobei",
+      "dyorgatzanogu",
+      "papyata"
     ]
   },
   "lingvistika": {
@@ -1191,7 +1195,8 @@
         "muhiislony",
         "pritormozi",
         "poangliiskili",
-        "etokakavtobusy"
+        "etokakavtobusy",
+        "dyorgatzanogu"
       ],
       "белорусский": [
         "letobabok"
