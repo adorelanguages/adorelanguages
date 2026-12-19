@@ -193,7 +193,8 @@
       "nyugimnasiya",
       "rukogreiki",
       "lazer",
-      "golovupeplom"
+      "golovupeplom",
+      "vsyobasta"
     ]
   },
   "yazyki": {
@@ -295,7 +296,9 @@
         "sharp",
         "lazer",
         "etokakavtobusy",
-        "dyorgatzanogu"
+        "dyorgatzanogu",
+        "datduba",
+        "raknagore"
       ],
       "арабский": [
         "pustynyasahara",
@@ -313,7 +316,8 @@
         "spokoinoinochi",
         "muhiislony",
         "studenty",
-        "papyata"
+        "papyata",
+        "raknagore"
       ],
       "белорусский": [
         "letobabok",
@@ -420,7 +424,8 @@
         "pritormozi",
         "poangliiskili",
         "larukav",
-        "obrativnimanie"
+        "obrativnimanie",
+        "datduba"
       ],
       "итальянский": [
         "pitsy",
@@ -470,7 +475,9 @@
         "yankaizarki",
         "nelegaly",
         "dityabezglaza",
-        "obrativnimanie"
+        "obrativnimanie",
+        "vsyobasta",
+        "raknagore"
       ],
       "каталанский": [
         "pitsy",
@@ -581,7 +588,8 @@
         "bezborsshcha",
         "uzhenegansy",
         "poturetski",
-        "udarderevom"
+        "udarderevom",
+        "datduba"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -636,7 +644,8 @@
         "privetpoka",
         "muhiislony",
         "nedopolovina",
-        "dityabezglaza"
+        "dityabezglaza",
+        "datduba"
       ],
       "португальский": [
         "kafune",
@@ -752,7 +761,8 @@
         "babieleto",
         "ruoanlaittojuoma",
         "vilozhki",
-        "larukav"
+        "larukav",
+        "raknagore"
       ],
       "французский": [
         "kakashektebe",
@@ -1060,7 +1070,8 @@
       "golovupeplom",
       "sovaivorobei",
       "dyorgatzanogu",
-      "papyata"
+      "papyata",
+      "raknagore"
     ]
   },
   "lingvistika": {
@@ -1198,7 +1209,9 @@
         "pritormozi",
         "poangliiskili",
         "etokakavtobusy",
-        "dyorgatzanogu"
+        "dyorgatzanogu",
+        "datduba",
+        "raknagore"
       ],
       "белорусский": [
         "letobabok"
@@ -1215,7 +1228,8 @@
         "kolbasopovodok",
         "schitatvoron",
         "pritormozi",
-        "poangliiskili"
+        "poangliiskili",
+        "datduba"
       ],
       "итальянский": [
         "dvuhnezaitsev",
@@ -1230,7 +1244,8 @@
         "vnoge",
         "svinyutebe",
         "nelegaly",
-        "dityabezglaza"
+        "dityabezglaza",
+        "raknagore"
       ],
       "каталанский": [
         "pisatmimotsvetochnogogorshka"
@@ -1265,7 +1280,8 @@
         "pernatye",
         "poangliiskili",
         "dityabezglaza",
-        "poturetski"
+        "poturetski",
+        "datduba"
       ],
       "норвежский": [
         "dvuhnezaitsev",
@@ -1288,7 +1304,8 @@
         "vdvuhshagah",
         "letobabok",
         "muhiislony",
-        "dityabezglaza"
+        "dityabezglaza",
+        "datduba"
       ],
       "украинский": [
         "letobabok"
@@ -1311,7 +1328,8 @@
         "mozgivgarderob",
         "tyomnyyles",
         "metamorfozy",
-        "babieleto"
+        "babieleto",
+        "raknagore"
       ],
       "французский": [
         "kakashektebe",
@@ -1388,7 +1406,8 @@
         "kaksobaka",
         "perebor",
         "spokoinoinochi",
-        "muhiislony"
+        "muhiislony",
+        "raknagore"
       ],
       "каракалпакский": [
         "sobralsyaiushyol"
@@ -1550,7 +1569,8 @@
       "aguti",
       "fartukkorove",
       "akvaobezyana",
-      "sovaivorobei"
+      "sovaivorobei",
+      "raknagore"
     ]
   },
   "sport": {
