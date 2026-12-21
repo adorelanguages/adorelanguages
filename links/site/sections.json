@@ -41,7 +41,8 @@
       "ruoanlaittojuoma",
       "pupki",
       "potselodrug",
-      "audism"
+      "audism",
+      "gazlaiting"
     ]
   },
   "strany": {
@@ -194,7 +195,9 @@
       "rukogreiki",
       "lazer",
       "golovupeplom",
-      "vsyobasta"
+      "vsyobasta",
+      "sinitsaoka",
+      "domkratovmech"
     ]
   },
   "yazyki": {
@@ -298,7 +301,9 @@
         "etokakavtobusy",
         "dyorgatzanogu",
         "datduba",
-        "raknagore"
+        "raknagore",
+        "gazlaiting",
+        "krasotaizakon"
       ],
       "арабский": [
         "pustynyasahara",
@@ -376,7 +381,8 @@
         "metamorfozy",
         "nedopolovina",
         "zont",
-        "konforka"
+        "konforka",
+        "domkratovmech"
       ],
       "греческий": [
         "kak-dela",
@@ -602,7 +608,8 @@
         "podsnezhnik",
         "buhgalteribyustgalter",
         "nedopolovina",
-        "konforka"
+        "konforka",
+        "domkratovmech"
       ],
       "норвежский": [
         "pitsy",
@@ -680,7 +687,9 @@
         "svoiilichuzhoi",
         "inostranki",
         "rukogreiki",
-        "golovupeplom"
+        "golovupeplom",
+        "avozinynetam",
+        "domkratovmech"
       ],
       "сербский": [
         "srpskopismo",
@@ -818,7 +827,8 @@
         "dityabezglaza",
         "fartukkorove",
         "unikum",
-        "poturetski"
+        "poturetski",
+        "krasotaizakon"
       ],
       "хорватский": [
         "listopad",
@@ -982,6 +992,9 @@
       ],
       "словенский": [
         "larukav"
+      ],
+      "латышский": [
+        "sinitsaoka"
       ]
     }
   },
@@ -1071,7 +1084,9 @@
       "sovaivorobei",
       "dyorgatzanogu",
       "papyata",
-      "raknagore"
+      "raknagore",
+      "avozinynetam",
+      "krasotaizakon"
     ]
   },
   "lingvistika": {
@@ -1472,7 +1487,8 @@
       "netlenka",
       "ochepyatki",
       "unesyonnyevetrom",
-      "raznyigarri"
+      "raznyigarri",
+      "domkratovmech"
     ]
   },
   "edanapitki": {
@@ -1570,7 +1586,8 @@
       "fartukkorove",
       "akvaobezyana",
       "sovaivorobei",
-      "raknagore"
+      "raknagore",
+      "sinitsaoka"
     ]
   },
   "sport": {

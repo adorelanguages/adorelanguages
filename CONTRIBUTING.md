@@ -1875,7 +1875,8 @@ viewBox (`currentVB`, устанавливается в `showCountry()` непо
 | Тема | Формулировка | Посты (порядок круга) |
 |---|---|---|
 | Имена | Ещё про имена здесь, здесь и здесь. | uzhenegansy, medvedberyoza, neprostomariya, prostoirlandtsy, zhenaburya, pikasso, yankaizarki, synkarla |
-| Аббревиатуры | Ещё про аббревиатуры … | raznonimy, napomoshch, ubityienot, ikea, spam, lazer, igraho, koza |
+| Аббревиатуры | Ещё про аббревиатуры … | raznonimy, napomoshch, ubityienot, ikea, spam, lazer, igraho, koza, avozinynetam |
+| Родственники (пара) | Ещё о родственниках здесь. | krasotaizakon ↔ sedmayavodanakisele |
 | Месяцы | Ещё про месяцы … | letniemesyacy, prazdnavgust, slavyanskiyavgust, semtyabr, listopad, pivozimoi, turkmenskie, lingvoprosiki4 |
 | Любовь | Ещё о любви … | zaberubol, lyuboviorgany, lyubovutki, tseluyu, chihatnalyubov |
 | Неразбериха (все со всеми) | Ещё о неразберихе здесь и здесь. | katavasiya, sobakahozyainaneuznaet, shestisem («Бардак» не подходит – он про турецкие стаканы) |
