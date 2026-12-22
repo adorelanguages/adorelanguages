@@ -42,7 +42,8 @@
       "pupki",
       "potselodrug",
       "audism",
-      "gazlaiting"
+      "gazlaiting",
+      "manifest"
     ]
   },
   "strany": {
@@ -303,7 +304,8 @@
         "datduba",
         "raknagore",
         "gazlaiting",
-        "krasotaizakon"
+        "krasotaizakon",
+        "manifest"
       ],
       "арабский": [
         "pustynyasahara",
@@ -1122,7 +1124,8 @@
       "vdohi",
       "omonimy",
       "trudneevseh",
-      "putkkapsloku"
+      "putkkapsloku",
+      "allofony"
     ]
   },
   "igraslov": {
