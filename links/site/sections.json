@@ -198,7 +198,8 @@
       "golovupeplom",
       "vsyobasta",
       "sinitsaoka",
-      "domkratovmech"
+      "domkratovmech",
+      "schotiporyadok"
     ]
   },
   "yazyki": {
@@ -305,7 +306,9 @@
         "raknagore",
         "gazlaiting",
         "krasotaizakon",
-        "manifest"
+        "manifest",
+        "taskatelyazyka",
+        "schotiporyadok"
       ],
       "арабский": [
         "pustynyasahara",
@@ -395,7 +398,8 @@
         "allo",
         "zadkadychnye",
         "vtulussovoi",
-        "lesikury"
+        "lesikury",
+        "taskatelyazyka"
       ],
       "датский": [
         "igraho",
@@ -490,7 +494,8 @@
       ],
       "каталанский": [
         "pitsy",
-        "pisatmimotsvetochnogogorshka"
+        "pisatmimotsvetochnogogorshka",
+        "schotiporyadok"
       ],
       "китайский": [
         "yaytsoibanan",
@@ -500,7 +505,8 @@
         "nuitvar",
         "mandarinskiy",
         "horosho",
-        "beremennyeushi"
+        "beremennyeushi",
+        "schotiporyadok"
       ],
       "коми": [
         "komi",
@@ -598,7 +604,10 @@
         "uzhenegansy",
         "poturetski",
         "udarderevom",
-        "datduba"
+        "datduba",
+        "biskvit",
+        "taskatelyazyka",
+        "schotiporyadok"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -628,7 +637,8 @@
         "vrovensolntsu",
         "tsenaibol",
         "vdvuhshagah",
-        "resheniya"
+        "resheniya",
+        "taskatelyazyka"
       ],
       "персидский": [
         "lyuboviorgany",
@@ -655,7 +665,8 @@
         "muhiislony",
         "nedopolovina",
         "dityabezglaza",
-        "datduba"
+        "datduba",
+        "taskatelyazyka"
       ],
       "португальский": [
         "kafune",
@@ -700,7 +711,8 @@
         "medovyymesyats",
         "yazykmamy",
         "yankaizarki",
-        "dityabezglaza"
+        "dityabezglaza",
+        "schotiporyadok"
       ],
       "словацкий": [
         "pitsy",
@@ -774,7 +786,8 @@
         "ruoanlaittojuoma",
         "vilozhki",
         "larukav",
-        "raknagore"
+        "raknagore",
+        "schotiporyadok"
       ],
       "французский": [
         "kakashektebe",
@@ -831,7 +844,9 @@
         "fartukkorove",
         "unikum",
         "poturetski",
-        "krasotaizakon"
+        "krasotaizakon",
+        "taskatelyazyka",
+        "schotiporyadok"
       ],
       "хорватский": [
         "listopad",
@@ -864,7 +879,8 @@
         "slavyanskiyavgust",
         "yankaizarki",
         "vodikikislik",
-        "robot"
+        "robot",
+        "schotiporyadok"
       ],
       "шведский": [
         "pitsy",
@@ -896,7 +912,8 @@
         "polnoygrudyu",
         "dvaipolovina",
         "baskskiy",
-        "skolkolet"
+        "skolkolet",
+        "schotiporyadok"
       ],
       "лезгинский": [
         "udareniya"
@@ -916,7 +933,8 @@
         "dvabelmesa"
       ],
       "исландский": [
-        "tyomnyyles"
+        "tyomnyyles",
+        "schotiporyadok"
       ],
       "урду": [
         "pakistan"
@@ -1089,7 +1107,8 @@
       "papyata",
       "raknagore",
       "avozinynetam",
-      "krasotaizakon"
+      "krasotaizakon",
+      "taskatelyazyka"
     ]
   },
   "lingvistika": {
