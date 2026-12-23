@@ -66,7 +66,8 @@
         "turkmenskie"
       ],
       "турция": [
-        "tseluyu"
+        "tseluyu",
+        "pravoglaza"
       ],
       "швейцария": [
         "latinskayashveytsariya",
@@ -308,7 +309,8 @@
         "krasotaizakon",
         "manifest",
         "taskatelyazyka",
-        "schotiporyadok"
+        "schotiporyadok",
+        "tochkiichyortochki"
       ],
       "арабский": [
         "pustynyasahara",
@@ -703,7 +705,8 @@
         "rukogreiki",
         "golovupeplom",
         "avozinynetam",
-        "domkratovmech"
+        "domkratovmech",
+        "tochkiichyortochki"
       ],
       "сербский": [
         "srpskopismo",
@@ -747,7 +750,8 @@
         "allo",
         "utyuzhitgolovu",
         "stany",
-        "kiosk"
+        "kiosk",
+        "pravoglaza"
       ],
       "удмуртский": [
         "udmurtprivet",
@@ -846,7 +850,8 @@
         "poturetski",
         "krasotaizakon",
         "taskatelyazyka",
-        "schotiporyadok"
+        "schotiporyadok",
+        "tochkiichyortochki"
       ],
       "хорватский": [
         "listopad",
@@ -1195,7 +1200,8 @@
       "huligany",
       "korally",
       "vodopad",
-      "strashno"
+      "strashno",
+      "bumerang"
     ]
   },
   "zagadki": {
@@ -1249,7 +1255,8 @@
         "etokakavtobusy",
         "dyorgatzanogu",
         "datduba",
-        "raknagore"
+        "raknagore",
+        "tochkiichyortochki"
       ],
       "белорусский": [
         "letobabok"
@@ -1352,7 +1359,8 @@
         "dvuhnezaitsev",
         "tseluyu",
         "nibelmesa",
-        "utyuzhitgolovu"
+        "utyuzhitgolovu",
+        "pravoglaza"
       ],
       "удмуртский": [
         "udmurtprivet",
@@ -1383,7 +1391,8 @@
         "poangliiskili",
         "dityabezglaza",
         "fartukkorove",
-        "poturetski"
+        "poturetski",
+        "tochkiichyortochki"
       ],
       "армянский": [
         "sobakahozyainaneuznaet",
@@ -1393,7 +1402,8 @@
       "русский": [
         "dvabelmesa",
         "nenashibarany",
-        "golovupeplom"
+        "golovupeplom",
+        "tochkiichyortochki"
       ],
       "греческий": [
         "tyomnyyles",
@@ -1551,7 +1561,8 @@
       "vaflirovat",
       "kivirdak",
       "nikapustysebe",
-      "bezborsshcha"
+      "bezborsshcha",
+      "pravoglaza"
     ]
   },
   "rasteniya": {
