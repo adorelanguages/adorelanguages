@@ -200,7 +200,8 @@
       "vsyobasta",
       "sinitsaoka",
       "domkratovmech",
-      "schotiporyadok"
+      "schotiporyadok",
+      "vetryakipryanik"
     ]
   },
   "yazyki": {
@@ -310,7 +311,8 @@
         "manifest",
         "taskatelyazyka",
         "schotiporyadok",
-        "tochkiichyortochki"
+        "tochkiichyortochki",
+        "slyozykrokodila"
       ],
       "арабский": [
         "pustynyasahara",
@@ -609,7 +611,8 @@
         "datduba",
         "biskvit",
         "taskatelyazyka",
-        "schotiporyadok"
+        "schotiporyadok",
+        "slyozykrokodila"
       ],
       "нидерландский": [
         "dikiiobraz",
@@ -668,7 +671,8 @@
         "nedopolovina",
         "dityabezglaza",
         "datduba",
-        "taskatelyazyka"
+        "taskatelyazyka",
+        "vetryakipryanik"
       ],
       "португальский": [
         "kafune",
@@ -1256,7 +1260,8 @@
         "dyorgatzanogu",
         "datduba",
         "raknagore",
-        "tochkiichyortochki"
+        "tochkiichyortochki",
+        "slyozykrokodila"
       ],
       "белорусский": [
         "letobabok"
@@ -1326,7 +1331,8 @@
         "poangliiskili",
         "dityabezglaza",
         "poturetski",
-        "datduba"
+        "datduba",
+        "slyozykrokodila"
       ],
       "норвежский": [
         "dvuhnezaitsev",
@@ -1350,7 +1356,8 @@
         "letobabok",
         "muhiislony",
         "dityabezglaza",
-        "datduba"
+        "datduba",
+        "vetryakipryanik"
       ],
       "украинский": [
         "letobabok"
@@ -1562,7 +1569,8 @@
       "kivirdak",
       "nikapustysebe",
       "bezborsshcha",
-      "pravoglaza"
+      "pravoglaza",
+      "vetryakipryanik"
     ]
   },
   "rasteniya": {
@@ -1621,7 +1629,8 @@
       "akvaobezyana",
       "sovaivorobei",
       "raknagore",
-      "sinitsaoka"
+      "sinitsaoka",
+      "slyozykrokodila"
     ]
   },
   "sport": {
