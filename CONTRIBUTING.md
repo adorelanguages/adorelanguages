@@ -281,7 +281,7 @@
      названия через « / »), а не одно название.**
 10. **Обновить `links/site/sections.json`**, если пост относится к разделу(ам)** – для «простых»
     разделов (`brendy`, `osobyeslova`, `etimologiya`, `illyustraciiayu`, `lingvistika`,
-    `igraslov`, `zagadki`, `toponimy`, `knigi`, `edanapitki`, `rasteniya`, `zhivotnye` – все с плоским массивом `"slugs"`)
+    `igraslov`, `zagadki`, `toponimy`, `knigi`, `edanapitki`, `rasteniya`, `zhivotnye`, `chastitela` – все с плоским массивом `"slugs"`)
     добавить slug в их `"slugs"` массив; для `strany`, `idiomy` и `yazyki` (у всех трёх объект
     `"languages"`, а не `"slugs"` – `strany` группирует по стране, `idiomy`/`yazyki` по языку)
     добавить slug в массив нужного ключа – `<раздел>.languages.<страна_или_язык>`, создав этот
@@ -1874,7 +1874,7 @@ viewBox (`currentVB`, устанавливается в `showCountry()` непо
 
 | Тема | Формулировка | Посты (порядок круга) |
 |---|---|---|
-| Имена | Ещё про имена здесь, здесь и здесь. | uzhenegansy, medvedberyoza, neprostomariya, prostoirlandtsy, zhenaburya, pikasso, yankaizarki, synkarla |
+| Имена | Ещё про имена здесь, здесь и здесь. | uzhenegansy, medvedberyoza, neprostomariya, prostoirlandtsy, zhenaburya, pikasso, yankaizarki, synkarla, natashairody |
 | Аббревиатуры | Ещё про аббревиатуры … | raznonimy, napomoshch, ubityienot, ikea, spam, lazer, igraho, koza, avozinynetam |
 | Родственники (все со всеми) | Ещё о родственниках здесь и здесь. | sedmayavodanakisele, krasotaizakon, bratyavengry |
 | Месяцы | Ещё про месяцы … | letniemesyacy, prazdnavgust, slavyanskiyavgust, semtyabr, listopad, pivozimoi, turkmenskie, lingvoprosiki4 |

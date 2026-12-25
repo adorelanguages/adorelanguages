@@ -201,7 +201,8 @@
       "sinitsaoka",
       "domkratovmech",
       "schotiporyadok",
-      "vetryakipryanik"
+      "vetryakipryanik",
+      "natashairody"
     ]
   },
   "yazyki": {
@@ -312,7 +313,8 @@
         "taskatelyazyka",
         "schotiporyadok",
         "tochkiichyortochki",
-        "slyozykrokodila"
+        "slyozykrokodila",
+        "poleznyipalets"
       ],
       "арабский": [
         "pustynyasahara",
@@ -392,7 +394,8 @@
         "nedopolovina",
         "zont",
         "konforka",
-        "domkratovmech"
+        "domkratovmech",
+        "natashairody"
       ],
       "греческий": [
         "kak-dela",
@@ -442,7 +445,8 @@
         "poangliiskili",
         "larukav",
         "obrativnimanie",
-        "datduba"
+        "datduba",
+        "natashairody"
       ],
       "итальянский": [
         "pitsy",
@@ -494,7 +498,8 @@
         "dityabezglaza",
         "obrativnimanie",
         "vsyobasta",
-        "raknagore"
+        "raknagore",
+        "natashairody"
       ],
       "каталанский": [
         "pitsy",
@@ -626,7 +631,8 @@
         "buhgalteribyustgalter",
         "nedopolovina",
         "konforka",
-        "domkratovmech"
+        "domkratovmech",
+        "natashairody"
       ],
       "норвежский": [
         "pitsy",
@@ -963,7 +969,8 @@
         "infix"
       ],
       "румынский": [
-        "metamorfozy"
+        "metamorfozy",
+        "natashairody"
       ],
       "японский": [
         "tsundoku",
@@ -1025,6 +1032,9 @@
       ],
       "латышский": [
         "sinitsaoka"
+      ],
+      "македонский": [
+        "natashairody"
       ]
     }
   },
@@ -1261,7 +1271,8 @@
         "datduba",
         "raknagore",
         "tochkiichyortochki",
-        "slyozykrokodila"
+        "slyozykrokodila",
+        "poleznyipalets"
       ],
       "белорусский": [
         "letobabok"
@@ -1660,6 +1671,58 @@
       "oksyumoronyvminiatyurishche",
       "odnimslovom",
       "dogonyalki"
+    ]
+  },
+  "chastitela": {
+    "title": "Части тела",
+    "slugs": [
+      "svsmbzglsnh",
+      "kafune",
+      "udachi",
+      "zabiratvolosy",
+      "mozgivgarderob",
+      "hlebnoeuho",
+      "glazzakroy",
+      "lyuboviorgany",
+      "vladeyutremyayazykami",
+      "zooanatomiya",
+      "bardak",
+      "dvaipolovina",
+      "teloslavyanina",
+      "dorogovato",
+      "tsenaibol",
+      "golovagologo",
+      "podcherkivattaliyu",
+      "kost",
+      "zhechresnicy",
+      "lohmatyydesert",
+      "kazahskayaposlovitsa",
+      "nipuhanipera",
+      "bashnyaizzuba",
+      "utyuzhitgolovu",
+      "bezvolos",
+      "zadkadychnye",
+      "vnoge",
+      "chasikipalchiki",
+      "kashavgolove",
+      "sobralsyaiushyol",
+      "pupki",
+      "potselodrug",
+      "klyuvszadi",
+      "holitileleyat",
+      "yazykvkarmane",
+      "beremennyeushi",
+      "nasheekrestik",
+      "dityabezglaza",
+      "kedy",
+      "rukogreiki",
+      "strashno",
+      "golovupeplom",
+      "sovaivorobei",
+      "dyorgatzanogu",
+      "sinitsaoka",
+      "bratyavengry",
+      "poleznyipalets"
     ]
   }
 }

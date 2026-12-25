@@ -190,6 +190,12 @@
     color: rgb(45,44,91);
   }
 
+  .related-columns {
+    display: grid;
+    grid-template-columns: minmax(0, max-content) minmax(0, max-content);
+    gap: 0 28px;
+    max-width: 100%;
+  }
   .share-btn {
     font-family: -apple-system, Segoe UI, sans-serif;
     font-size: 0.95em;
@@ -348,13 +354,18 @@
 
   <!--SECTIONS-->
 
-    <div class="related">
+  <div class="related">
     <p class="related-title">Разделы:</p>
-    <ul>
-      <li><a href="/links/site/section/yazyki/?lang=финский">Языки: финский</a></li>
-      <li><a href="/links/site/section/idiomy/finskiy/">Идиомы: финский</a></li>
-      <li><a href="/links/site/section/illyustraciiayu/">Иллюстрации Анны Юдиной</a></li>
-    </ul>
+    <div class="related-columns">
+      <ul>
+        <li><a href="/links/site/section/yazyki/?lang=финский">Языки: финский</a></li>
+        <li><a href="/links/site/section/idiomy/finskiy/">Идиомы: финский</a></li>
+      </ul>
+      <ul>
+        <li><a href="/links/site/section/chastitela/">Части тела</a></li>
+        <li><a href="/links/site/section/illyustraciiayu/">Иллюстрации Анны Юдиной</a></li>
+      </ul>
+    </div>
   </div>
 
   <div class="toggle">
